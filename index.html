@@ -1,0 +1,480 @@
+<!doctype html>
+<!-- Graal Reader v1.0.0 build 7 (web) -->
+<html lang="ru" data-theme="dark" data-font="1">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>РћСЃРєРІРµСЂРЅС‘РЅРЅС‹Р№ Р“СЂР°Р°Р»СЊ В· РљРѕСЂРѕР»Рё РєСЂР°С…Р°</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#14110f">
+  <link rel="stylesheet" href="app.min.css">
+  <script>window.__GRAAL_RELEASE__={"mode":"web","packDir":"packs","coreFile":"c29c5146a78.pak","salt":"c9c6aa2ebb1d7488e58039e0","k":[[244,59,246,244,148,232,224,161],[242,12,56,192,241,47,40,228],[87,216,225,62,165,137,131,62],[17,153,103,71,192,91,21,176]],"m":[152,12,137,221,205,106,99,147,107,188,62,120,91,235,22,42,79,117,88,98,62,33,204,210,191,127,29,147,2,208,130,103],"domains":[],"cacheName":"graal-reader-v1.0.0-b7"};</script>
+  <script src="app.min.js" defer></script>
+</head>
+<body>
+  <div id="boot-screen" class="boot-screen" role="status" aria-live="polite" aria-label="Р—Р°РіСЂСѓР·РєР° СЂРµСЃСѓСЂСЃРѕРІ">
+    <canvas id="boot-canvas" class="boot-canvas" aria-hidden="true"></canvas>
+    <div class="boot-mist boot-mist-a" aria-hidden="true"></div>
+    <div class="boot-mist boot-mist-b" aria-hidden="true"></div>
+    <div class="boot-inner">
+      <p class="boot-eyebrow">РћСЃРєРІРµСЂРЅС‘РЅРЅС‹Р№ Р“СЂР°Р°Р»СЊ В· РљРѕСЂРѕР»Рё РєСЂР°С…Р°</p>
+      <div class="boot-menhir-stage">
+        <button id="boot-menhir-btn" type="button" class="boot-menhir-btn" title="РќР°Р¶РјРёС‚Рµ, С‡С‚РѕР±С‹ СЂР°Р·Р¶РµС‡СЊ РїР»Р°РјСЏ РјРµРЅРіРёСЂР° (РёР»Рё РєР»Р°РІРёС€Р° РџСЂРѕР±РµР»)" aria-label="Р Р°Р·Р¶РµС‡СЊ РїР»Р°РјСЏ РјРµРЅРіРёСЂР°">
+          <svg class="boot-menhir-svg" viewBox="0 0 220 220" width="220" height="220" aria-hidden="true">
+            <defs>
+              <radialGradient id="boot-core-glow" cx="50%" cy="54%" r="48%">
+                <stop offset="0%" stop-color="#ffd98a" stop-opacity="0.92"/>
+                <stop offset="45%" stop-color="#c9903d" stop-opacity="0.34"/>
+                <stop offset="100%" stop-color="#6b3fa0" stop-opacity="0"/>
+              </radialGradient>
+              <linearGradient id="boot-stone-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#302b36"/>
+                <stop offset="55%" stop-color="#1d1a22"/>
+                <stop offset="100%" stop-color="#121016"/>
+              </linearGradient>
+              <linearGradient id="boot-ring-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#f2cf84"/>
+                <stop offset="50%" stop-color="#d49e4a"/>
+                <stop offset="100%" stop-color="#9e6bc7"/>
+              </linearGradient>
+            </defs>
+            <circle class="boot-aura" cx="110" cy="110" r="98" fill="url(#boot-core-glow)"/>
+            <g class="boot-ring-outer">
+              <circle cx="110" cy="110" r="103" fill="none" stroke="rgba(218,176,104,0.22)" stroke-width="1" stroke-dasharray="3 7"/>
+              <circle cx="110" cy="7" r="2.2" fill="#e5bf74"/>
+              <circle cx="213" cy="110" r="1.8" fill="#b48cd8"/>
+              <circle cx="110" cy="213" r="2.2" fill="#e5bf74"/>
+              <circle cx="7" cy="110" r="1.8" fill="#b48cd8"/>
+            </g>
+            <g class="boot-ring-inner">
+              <circle cx="110" cy="110" r="84" fill="none" stroke="rgba(168,124,214,0.24)" stroke-width="1" stroke-dasharray="14 10 4 10"/>
+            </g>
+            <circle cx="110" cy="110" r="94" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="3.2"/>
+            <circle id="boot-ring-progress" class="boot-ring-progress" cx="110" cy="110" r="94" fill="none" stroke="url(#boot-ring-grad)" stroke-width="3.6" stroke-linecap="round" stroke-dasharray="590.62" stroke-dashoffset="590.62" transform="rotate(-90 110 110)"/>
+            <!-- Weathered standing Menhir silhouette -->
+            <path class="boot-stone" d="M110 38 L128 54 L137 96 L142 162 L134 176 L86 176 L78 162 L83 96 L92 54 Z" fill="url(#boot-stone-grad)" stroke="rgba(218,176,104,0.42)" stroke-width="1.4"/>
+            <path d="M95 57 L90 100 L86 164 M125 57 L130 100 L134 164" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+            <!-- Carved glowing runes on the Menhir -->
+            <g class="boot-runes" fill="none" stroke="#f2ca7d" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M110 62 L110 92 M100 72 L110 62 L120 72 M102 82 L118 82"/>
+              <circle cx="110" cy="114" r="12" stroke-opacity="0.88"/>
+              <path d="M110 104 C115 110, 115 118, 110 124 C105 118, 105 110, 110 104 Z" fill="rgba(255,214,132,0.42)"/>
+              <path d="M102 138 L110 148 L118 138 M110 132 L110 162 M101 156 L119 156"/>
+            </g>
+            <!-- Hearth flame core -->
+            <circle class="boot-flame-dot" cx="110" cy="114" r="4.5" fill="#fff0c8"/>
+          </svg>
+        </button>
+        <span id="boot-stoke-badge" class="boot-stoke-badge" hidden>РџР»Р°РјСЏ РјРµРЅРіРёСЂР°: вњ¦ 0</span>
+      </div>
+      <h2 id="boot-title" class="boot-title">Р—Р°Р¶РёРіР°РµРј РјРµРЅРіРёСЂвЂ¦</h2>
+      <p id="boot-stage" class="boot-stage">РџСЂРѕР±СѓР¶РґР°РµРј С…СЂРѕРЅРёРєРё Р—Р°РїР°РґРЅРѕРіРѕ РђРІР°Р»РѕРЅР°вЂ¦</p>
+      <div class="boot-progress-wrap">
+        <div class="boot-progress-track">
+          <div id="boot-progress-fill" class="boot-progress-fill"></div>
+        </div>
+        <div class="boot-progress-meta">
+          <span id="boot-percent" class="boot-percent">0%</span>
+          <span id="boot-detail" class="boot-detail">РџРѕРґРіРѕС‚РѕРІРєР°вЂ¦</span>
+        </div>
+      </div>
+      <div id="boot-lore-box" class="boot-lore-box">
+        <p id="boot-lore-text" class="boot-lore-text">РџРѕРєР° РіРѕСЂРёС‚ РјРµРЅРіРёСЂ, РњР°СЂРµРІРѕ РѕС‚СЃС‚СѓРїР°РµС‚ вЂ” РЅРѕ РЅРё РѕРґРёРЅ РѕРіРѕРЅСЊ РІ Р—Р°РїР°РґРЅРѕРј РђРІР°Р»РѕРЅРµ РЅРµ РІРµС‡РµРЅ.</p>
+        <div class="boot-lore-foot">
+          <span class="boot-hint">РќР°Р¶РјРёС‚Рµ РЅР° РјРµРЅРіРёСЂ РёР»Рё РІРѕРґРёС‚Рµ РєСѓСЂСЃРѕСЂРѕРј, С‡С‚РѕР±С‹ СЂР°СЃСЃРµСЏС‚СЊ РњР°СЂРµРІРѕ</span>
+          <button id="boot-lore-next" type="button" class="boot-lore-next">Р•С‰С‘ РїСЂРµРґР°РЅРёРµ в†’</button>
+        </div>
+      </div>
+      <div id="boot-error" class="boot-error" hidden>
+        <p id="boot-error-text"></p>
+        <button id="boot-retry" type="button" class="btn-primary">РџРѕРІС‚РѕСЂРёС‚СЊ Р·Р°РіСЂСѓР·РєСѓ</button>
+      </div>
+    </div>
+  </div>
+  <div id="art-backdrop" class="art-backdrop" aria-hidden="true">
+    <div class="art-backdrop-layer is-a"></div>
+    <div class="art-backdrop-layer is-b"></div>
+    <div class="art-backdrop-veil"></div>
+  </div>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <p class="eyebrow">РљРѕСЂРѕР»Рё РєСЂР°С…Р°</p>
+        <h1>РћСЃРєРІРµСЂРЅС‘РЅРЅС‹Р№ Р“СЂР°Р°Р»СЊ</h1>
+        <p class="subtitle">Р–СѓСЂРЅР°Р» РёСЃСЃР»РµРґРѕРІР°РЅРёР№ Рё РљРЅРёРіР° СЃРµРєСЂРµС‚РѕРІ</p>
+      </div>
+      <div class="toolbar" role="toolbar" aria-label="Р‘С‹СЃС‚СЂС‹Рµ РёРЅСЃС‚СЂСѓРјРµРЅС‚С‹">
+        <button id="menu-btn" type="button" class="tool-btn" title="РћС‚РєСЂС‹С‚СЊ РіР»Р°РІРЅРѕРµ РјРµРЅСЋ Рё СЃР»РѕС‚С‹ СЃРѕС…СЂР°РЅРµРЅРёР№">
+          <span class="tool-icon" aria-hidden="true">в°</span>
+          <span class="tool-label">РњРµРЅСЋ</span>
+        </button>
+        <button id="save-panel-btn" type="button" class="tool-btn" aria-haspopup="dialog" aria-controls="save-panel-dialog" title="РћС‚РєСЂС‹С‚СЊ РїР°РЅРµР»СЊ СЃРѕС…СЂР°РЅРµРЅРёСЏ РѕС‚СЂСЏРґР° Рё РєР°РјРїР°РЅРёРё">
+          <span class="tool-icon" aria-hidden="true">рџ’ѕ</span>
+          <span class="tool-label">РЎРµР№РІ</span>
+          <span id="save-panel-badge" class="badge badge-subtle" hidden>РЎ1 В· Р”1</span>
+        </button>
+        <button id="world-map-btn" type="button" class="tool-btn" aria-haspopup="dialog" aria-controls="world-map-dialog" title="РћС‚РєСЂС‹С‚СЊ РѕР±С‰СѓСЋ РєР°СЂС‚Сѓ РђРІР°Р»РѕРЅР°">
+          <span class="tool-icon" aria-hidden="true">рџ—є</span>
+          <span class="tool-label">РљР°СЂС‚Р°</span>
+        </button>
+        <button id="region-btn" type="button" class="tool-btn" aria-haspopup="dialog" aria-controls="region-dialog" title="РћС‚РєСЂС‹С‚СЊ РєР°СЂС‚Сѓ С‚РµРєСѓС‰РµР№ РјРµСЃС‚РЅРѕСЃС‚Рё">
+          <span class="tool-icon" aria-hidden="true">рџ§­</span>
+          <span class="tool-label">РњРµСЃС‚РЅРѕСЃС‚СЊ</span>
+          <span id="region-badge" class="badge badge-subtle" hidden>I</span>
+        </button>
+        <button id="achievements-btn" type="button" class="tool-btn" aria-haspopup="dialog" aria-controls="achievements-drawer">
+          <span class="tool-label">Р”РѕСЃС‚РёР¶РµРЅРёСЏ</span>
+          <span id="achievements-badge" class="badge" hidden>0</span>
+        </button>
+        <button id="theme-toggle" type="button" class="tool-btn" title="РџРµСЂРµРєР»СЋС‡РёС‚СЊ С‚РµРјСѓ (РќРѕС‡РЅРѕР№ СЃС‚РѕР» / РџРµСЂРіР°РјРµРЅС‚)">
+          <span id="theme-label" class="tool-label">РќРѕС‡РЅРѕР№ СЃС‚РѕР»</span>
+        </button>
+        <button id="settings-btn" type="button" class="tool-btn" aria-expanded="false" aria-controls="settings-panel">
+          <span class="tool-label">РќР°СЃС‚СЂРѕР№РєРё</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="controls" aria-label="РќР°РІРёРіР°С†РёСЏ Рё С„РёР»СЊС‚СЂС‹">
+      <form id="open-form" class="open-form">
+        <label class="field-book">
+          <span class="field-label">РСЃС‚РѕС‡РЅРёРє</span>
+          <select id="book">
+            <option value="journal">Р–СѓСЂРЅР°Р»</option>
+            <option value="secrets">РљРЅРёРіР° СЃРµРєСЂРµС‚РѕРІ</option>
+          </select>
+        </label>
+        <label class="field-number number-label">
+          <span class="field-label">РќРѕРјРµСЂ</span>
+          <input id="number" type="text" placeholder="103, 103-Р‘ РёР»Рё 132-Р’" autocomplete="off" required aria-describedby="number-help">
+        </label>
+        <button id="open-button" type="submit" class="btn-primary" disabled>РћС‚РєСЂС‹С‚СЊ</button>
+      </form>
+      <p id="number-help" class="help-text muted">Р–СѓСЂРЅР°Р»: РЅРѕРјРµСЂ РєР°СЂС‚С‹, РЅР°РїСЂРёРјРµСЂ 103, 103-Р‘, 132-Р’. РљРЎ: 1вЂ“1200. Enter РѕС‚РєСЂС‹РІР°РµС‚ РЅРѕРІСѓСЋ С†РµРїРѕС‡РєСѓ.</p>
+
+      <div id="recent-bar" class="recent-bar" aria-label="РќРµРґР°РІРЅРёРµ Р»РѕРєР°С†РёРё" hidden></div>
+
+      <div class="quick-bar">
+        <div class="filter-pills" role="group" aria-label="РЎРІРµС‚РѕС„РёР»СЊС‚СЂС‹ Рё РѕР·РІСѓС‡РєР°">
+          <label class="pill pill-red"><input id="filter-red" type="checkbox"> <span>РљСЂР°СЃРЅС‹Р№ С„РёР»СЊС‚СЂ</span></label>
+          <label class="pill pill-blue"><input id="filter-blue" type="checkbox"> <span>РЎРёРЅРёР№ С„РёР»СЊС‚СЂ</span></label>
+          <label class="pill pill-audio"><input id="autoplay-quick" type="checkbox"> <span>РђРІС‚РѕРѕР·РІСѓС‡РєР°</span></label>
+        </div>
+        <div class="chain-actions">
+          <button id="step-back" type="button" class="btn-ghost" disabled title="РћС‚РјРµРЅРёС‚СЊ РїРѕСЃР»РµРґРЅРёР№ С€Р°Рі С†РµРїРѕС‡РєРё">РЁР°Рі РЅР°Р·Р°Рґ</button>
+          <button id="reset" type="button" class="btn-ghost">РЎР±СЂРѕСЃРёС‚СЊ</button>
+        </div>
+      </div>
+
+      <div id="settings-panel" class="settings-panel" hidden>
+        <div class="settings-grid">
+          <div class="setting-group">
+            <span class="setting-title">Р Р°Р·РјРµСЂ С‚РµРєСЃС‚Р°</span>
+            <div class="segmented" role="group" aria-label="Р Р°Р·РјРµСЂ С€СЂРёС„С‚Р°">
+              <button type="button" class="font-btn" data-font-step="0" aria-pressed="false">Aв€’</button>
+              <button type="button" class="font-btn" data-font-step="1" aria-pressed="true">A</button>
+              <button type="button" class="font-btn" data-font-step="2" aria-pressed="false">A+</button>
+              <button type="button" class="font-btn" data-font-step="3" aria-pressed="false">A++</button>
+            </div>
+          </div>
+          <div class="setting-group">
+            <span class="setting-title">РЎРєРѕСЂРѕСЃС‚СЊ РѕР·РІСѓС‡РєРё</span>
+            <div class="segmented" role="group" aria-label="РЎРєРѕСЂРѕСЃС‚СЊ РѕР·РІСѓС‡РєРё">
+              <button type="button" class="speed-btn" data-speed="0.85" aria-pressed="false">0.85Г—</button>
+              <button type="button" class="speed-btn" data-speed="1" aria-pressed="true">1Г—</button>
+              <button type="button" class="speed-btn" data-speed="1.15" aria-pressed="false">1.15Г—</button>
+              <button type="button" class="speed-btn" data-speed="1.25" aria-pressed="false">1.25Г—</button>
+              <button type="button" class="speed-btn" data-speed="1.5" aria-pressed="false">1.5Г—</button>
+            </div>
+          </div>
+          <div class="setting-group setting-checks">
+            <span class="setting-title">РџР°СЂС‚РёСЏ Рё РѕР·РІСѓС‡РєР°</span>
+            <label class="check-row"><input id="autoplay-audio" type="checkbox"> <span>РђРІС‚РѕРІРѕСЃРїСЂРѕРёР·РІРµРґРµРЅРёРµ РѕР·РІСѓС‡РєРё</span></label>
+            <label class="check-row"><input id="isolute" type="checkbox"> <span>РР·РѕР»СЋС‚ РІ РєРѕРјР°РЅРґРµ</span></label>
+            <label class="check-row"><input id="vision-read" type="checkbox"> <span>Р’РёРґРµРЅРёРµ РїСЂРѕС‡РёС‚Р°РЅРѕ РєРѕРјР°РЅРґРѕР№ (С‚РµРєСѓС‰Р°СЏ Р»РѕРєР°С†РёСЏ)</span></label>
+          </div>
+          <div class="setting-group setting-screensaver">
+            <span class="setting-title">РђС‚РјРѕСЃС„РµСЂР° Рё СЃРєСЂРёРЅСЃРµР№РІРµСЂ</span>
+            <label class="check-row"><input id="art-backdrop-toggle" type="checkbox"> <span>Р¤РѕРЅРѕРІС‹Рµ Р°СЂС‚С‹ РјРµСЃС‚РЅРѕСЃС‚Рё</span></label>
+            <label class="check-row"><input id="screensaver-enabled" type="checkbox"> <span>РЎРєСЂРёРЅСЃРµР№РІРµСЂ РїСЂРё Р±РµР·РґРµР№СЃС‚РІРёРё</span></label>
+            <div id="screensaver-slider-wrap" class="slider-row">
+              <div class="slider-head">
+                <label for="screensaver-minutes" class="muted">Р—Р°РґРµСЂР¶РєР° РїРѕРєР°Р·Р°</label>
+                <strong id="screensaver-value" class="slider-value">3 РјРёРЅ</strong>
+              </div>
+              <input id="screensaver-minutes" type="range" min="1" max="10" step="1" value="3" aria-label="Р§РµСЂРµР· СЃРєРѕР»СЊРєРѕ РјРёРЅСѓС‚ РІРєР»СЋС‡Р°С‚СЊ СЃРєСЂРёРЅСЃРµР№РІРµСЂ">
+              <div class="slider-ticks muted" aria-hidden="true">
+                <span>1 РјРёРЅ</span>
+                <span>5 РјРёРЅ</span>
+                <span>10 РјРёРЅ</span>
+              </div>
+            </div>
+            <button id="screensaver-preview" type="button" class="btn-ghost btn-compact">РџРѕРєР°Р·Р°С‚СЊ СЃРєСЂРёРЅСЃРµР№РІРµСЂ СЃРµР№С‡Р°СЃ</button>
+          </div>
+        </div>
+      </div>
+
+      <p id="isolute-warning" class="warning" hidden>РР·РѕР»СЋС‚ РІ РєРѕРјР°РЅРґРµ: С‡С‚РµРЅРёРµ РІРёРґРµРЅРёР№ РІ Р»РѕРєР°С†РёСЏС… РѕР±СЏР·Р°С‚РµР»СЊРЅРѕ. РЎРІРµСЂСЏР№С‚РµСЃСЊ СЃ РѕСЂРёРіРёРЅР°Р»РѕРј. РџРµСЂРµРєР»СЋС‡Р°С‚РµР»СЊ РЅРµ РґРѕР±Р°РІР»СЏРµС‚ РїРµС‡Р°С‚СЊ Рё РЅРµ РѕС‚РјРµС‡Р°РµС‚ РІРёРґРµРЅРёРµ РїСЂРѕС‡РёС‚Р°РЅРЅС‹Рј.</p>
+    </section>
+
+    <p id="message" class="status-line muted" role="status" aria-live="polite">Р—Р°РіСЂСѓР·РєР° РёРЅРґРµРєСЃР°вЂ¦</p>
+    <section id="vision-controls" aria-label="Р’РёРґРµРЅРёРµ Р»РѕРєР°С†РёРё" hidden></section>
+    <nav id="history" aria-label="РСЃС‚РѕСЂРёСЏ С†РµРїРѕС‡РєРё"></nav>
+    <section id="chain" aria-label="РџРѕС€Р°РіРѕРІРѕРµ С‡С‚РµРЅРёРµ"></section>
+    <noscript><p class="warning">Р”Р»СЏ С‡С‚РµРЅРёСЏ РЅСѓР¶РµРЅ JavaScript. Р’РєР»СЋС‡РёС‚Рµ JavaScript РІ РЅР°СЃС‚СЂРѕР№РєР°С… Р±СЂР°СѓР·РµСЂР° Рё РѕР±РЅРѕРІРёС‚Рµ СЃС‚СЂР°РЅРёС†Сѓ.</p></noscript>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-note">РџСЂРѕРІРµСЂСЏР№С‚Рµ РЅРµСЂР°Р·РѕР±СЂР°РЅРЅС‹Рµ РїСЂР°РІРёР»Р° РїРѕ РѕСЂРёРіРёРЅР°Р»Сѓ. РџСЂРёР»РѕР¶РµРЅРёРµ РЅРµ РјРµРЅСЏРµС‚ СЃРѕСЃС‚РѕСЏРЅРёРµ РїР°СЂС‚РёРё Рё РЅРµ СЃРїРёСЃС‹РІР°РµС‚ СЂРµСЃСѓСЂСЃС‹.</span>
+    <span id="app-version" class="app-version" title="Р’РµСЂСЃРёСЏ Рё РЅРѕРјРµСЂ СЃР±РѕСЂРєРё С‡РёС‚Р°Р»РєРё" hidden></span>
+  </footer>
+
+  <dialog id="confirm-dialog" class="modal-dialog" aria-labelledby="confirm-title">
+    <form method="dialog" class="modal-card">
+      <h2 id="confirm-title" class="modal-title">РџРѕРґС‚РІРµСЂР¶РґРµРЅРёРµ</h2>
+      <p id="confirm-body" class="modal-body"></p>
+      <div class="modal-actions">
+        <button id="confirm-cancel" type="button" class="btn-ghost">РћС‚РјРµРЅР°</button>
+        <button id="confirm-ok" type="button" class="btn-primary">РџСЂРѕРґРѕР»Р¶РёС‚СЊ</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div id="drawer-backdrop" class="drawer-backdrop" hidden></div>
+  <aside id="hero-rail" class="hero-rail" aria-label="РћС‚СЂСЏРґ РіРµСЂРѕРµРІ" hidden></aside>
+  <div id="floating-actions" class="floating-actions" hidden>
+    <button id="step-back-fab" type="button" class="floating-step-back" disabled title="РћС‚РјРµРЅРёС‚СЊ РїРѕСЃР»РµРґРЅРёР№ С€Р°Рі С†РµРїРѕС‡РєРё">
+      <span aria-hidden="true">в†¶</span>
+      <span>РЁР°Рі РЅР°Р·Р°Рґ</span>
+    </button>
+  </div>
+  <button id="achievements-tab" type="button" class="achievements-edge-tab" aria-haspopup="dialog" aria-controls="achievements-drawer" title="РћС‚РєСЂС‹С‚СЊ Р»РёСЃС‚ РґРѕСЃС‚РёР¶РµРЅРёР№">
+    <span class="edge-tab-icon" aria-hidden="true">вњ¦</span>
+    <span class="edge-tab-label">Р”РѕСЃС‚РёР¶РµРЅРёСЏ</span>
+    <span id="achievements-tab-badge" class="badge" hidden>0</span>
+  </button>
+
+  <dialog id="achievement-dialog" class="modal-dialog ach-modal" aria-labelledby="ach-modal-title">
+    <div id="ach-modal-card" class="ach-modal-card" data-fx="gold">
+      <div class="ach-fx-layer" aria-hidden="true">
+        <div class="ach-fx-aura"></div>
+        <div class="ach-fx-rays"></div>
+        <div class="ach-fx-ring"></div>
+        <div id="ach-fx-particles" class="ach-fx-particles"></div>
+      </div>
+      <div class="ach-modal-content">
+        <p class="ach-modal-eyebrow">РќРѕРІРѕРµ РґРѕСЃС‚РёР¶РµРЅРёРµ</p>
+        <div class="ach-emblem-wrap">
+          <div id="ach-modal-emblem" class="ach-emblem" aria-hidden="true">вњ¦</div>
+        </div>
+        <h2 id="ach-modal-title" class="ach-modal-title">Р”РѕСЃС‚РёР¶РµРЅРёРµ</h2>
+        <p id="ach-modal-part" class="ach-modal-part"></p>
+        <p id="ach-modal-desc" class="ach-modal-desc"></p>
+        <div id="ach-modal-preview" class="ach-modal-preview" aria-label="РЇС‡РµР№РєРё РґРѕСЃС‚РёР¶РµРЅРёСЏ"></div>
+        <div class="ach-modal-actions">
+          <button id="ach-modal-decline" type="button" class="btn-ghost">РќРµ СЃРµР№С‡Р°СЃ</button>
+          <button id="ach-modal-accept" type="button" class="btn-primary ach-accept-btn">РћС‚РјРµС‚РёС‚СЊ РґРѕСЃС‚РёР¶РµРЅРёРµ</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <aside id="achievements-drawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="achievements-title" hidden>
+    <div class="drawer-head">
+      <h2 id="achievements-title">Р›РёСЃС‚ РґРѕСЃС‚РёР¶РµРЅРёР№</h2>
+      <button id="achievements-close" type="button" class="btn-ghost btn-icon" aria-label="Р—Р°РєСЂС‹С‚СЊ">вњ•</button>
+    </div>
+    <div class="drawer-toolbar">
+      <div class="segmented" role="tablist" aria-label="Р›РёСЃС‚С‹ РґРѕСЃС‚РёР¶РµРЅРёР№">
+        <button type="button" id="ach-tab-main" class="ach-tab" data-sheet="main" role="tab" aria-selected="true">РћСЃРЅРѕРІРЅС‹Рµ</button>
+        <button type="button" id="ach-tab-lost" class="ach-tab" data-sheet="lost_chapters" role="tab" aria-selected="false">РџРѕС‚РµСЂСЏРЅРЅС‹Рµ РіР»Р°РІС‹</button>
+      </div>
+      <input id="achievements-search" type="search" placeholder="РџРѕРёСЃРє РґРѕСЃС‚РёР¶РµРЅРёСЏвЂ¦" autocomplete="off">
+    </div>
+    <div id="achievements-list" class="drawer-body"></div>
+    <div class="drawer-foot">
+      <span id="achievements-summary" class="muted">РћС‚РјРµС‡РµРЅРѕ: 0</span>
+      <button id="achievements-reset" type="button" class="btn-ghost">РЎР±СЂРѕСЃРёС‚СЊ РѕС‚РјРµС‚РєРё</button>
+    </div>
+  </aside>
+
+  <dialog id="world-map-dialog" class="modal-dialog map-dialog" aria-labelledby="world-map-title">
+    <div class="map-modal-shell">
+      <div class="map-modal-head">
+        <div class="map-modal-titles">
+          <p class="map-modal-eyebrow">Р—Р°РїР°РґРЅС‹Р№ РђРІР°Р»РѕРЅ</p>
+          <h2 id="world-map-title" class="map-modal-title">РћР±С‰Р°СЏ РєР°СЂС‚Р°</h2>
+        </div>
+        <div class="map-modal-controls">
+          <div class="zoom-controls" role="group" aria-label="РњР°СЃС€С‚Р°Р± РєР°СЂС‚С‹">
+            <button type="button" class="btn-ghost btn-icon zoom-out" title="РЈРјРµРЅСЊС€РёС‚СЊ">в€’</button>
+            <button type="button" class="btn-ghost zoom-reset" title="РџРѕ СЂР°Р·РјРµСЂСѓ РѕРєРЅР°">100%</button>
+            <button type="button" class="btn-ghost btn-icon zoom-in" title="РЈРІРµР»РёС‡РёС‚СЊ">+</button>
+          </div>
+          <button id="world-map-close" type="button" class="btn-ghost btn-icon" aria-label="Р—Р°РєСЂС‹С‚СЊ РєР°СЂС‚Сѓ">вњ•</button>
+        </div>
+      </div>
+      <div id="world-map-stage" class="map-stage" tabindex="0">
+        <div class="map-canvas">
+          <img id="world-map-img" class="map-image" alt="РћР±С‰Р°СЏ РєР°СЂС‚Р° Р—Р°РїР°РґРЅРѕРіРѕ РђРІР°Р»РѕРЅР°" draggable="false">
+        </div>
+        <p class="map-hint muted">РљРѕР»С‘СЃРёРєРѕ РјС‹С€Рё РёР»Рё РєРЅРѕРїРєРё вЂ” РјР°СЃС€С‚Р°Р± В· РїРµСЂРµС‚Р°СЃРєРёРІР°РЅРёРµ вЂ” РѕР±Р·РѕСЂ В· РґРІРѕР№РЅРѕР№ РєР»РёРє вЂ” РїСЂРёР±Р»РёР·РёС‚СЊ</p>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="region-dialog" class="modal-dialog map-dialog region-dialog" aria-labelledby="region-modal-title">
+    <div class="map-modal-shell">
+      <div class="map-modal-head">
+        <div class="map-modal-titles">
+          <p id="region-modal-eyebrow" class="map-modal-eyebrow">РњРµСЃС‚РЅРѕСЃС‚СЊ</p>
+          <h2 id="region-modal-title" class="map-modal-title">РџРµСЂРµРІР°Р» РљРѕСЂРѕР»СЏ</h2>
+        </div>
+        <div id="region-switcher" class="region-switcher" role="tablist" aria-label="РћС‚РєСЂС‹С‚С‹Рµ РјРµСЃС‚РЅРѕСЃС‚Рё" hidden></div>
+        <div class="map-modal-controls">
+          <div class="zoom-controls" role="group" aria-label="РњР°СЃС€С‚Р°Р± РєР°СЂС‚С‹ РјРµСЃС‚РЅРѕСЃС‚Рё">
+            <button type="button" class="btn-ghost btn-icon zoom-out" title="РЈРјРµРЅСЊС€РёС‚СЊ">в€’</button>
+            <button type="button" class="btn-ghost zoom-reset" title="РџРѕ СЂР°Р·РјРµСЂСѓ РѕРєРЅР°">100%</button>
+            <button type="button" class="btn-ghost btn-icon zoom-in" title="РЈРІРµР»РёС‡РёС‚СЊ">+</button>
+          </div>
+          <button id="region-close" type="button" class="btn-ghost btn-icon" aria-label="Р—Р°РєСЂС‹С‚СЊ РѕРєРЅРѕ РјРµСЃС‚РЅРѕСЃС‚Рё">вњ•</button>
+        </div>
+      </div>
+      <div id="region-map-stage" class="map-stage" tabindex="0">
+        <div class="map-canvas">
+          <img id="region-map-img" class="map-image" alt="РљР°СЂС‚Р° РјРµСЃС‚РЅРѕСЃС‚Рё" draggable="false">
+        </div>
+        <p class="map-hint muted">РљРѕР»С‘СЃРёРєРѕ РјС‹С€Рё РёР»Рё РєРЅРѕРїРєРё вЂ” РјР°СЃС€С‚Р°Р± В· РїРµСЂРµС‚Р°СЃРєРёРІР°РЅРёРµ вЂ” РѕР±Р·РѕСЂ В· РґРІРѕР№РЅРѕР№ РєР»РёРє вЂ” РїСЂРёР±Р»РёР·РёС‚СЊ</p>
+      </div>
+      <div id="region-audio-bar" class="region-audio-bar" hidden>
+        <span class="region-audio-label">рџ”Љ РћР·РІСѓС‡РєР° РјРµСЃС‚РЅРѕСЃС‚Рё</span>
+        <audio id="region-audio" controls preload="auto"></audio>
+      </div>
+    </div>
+  </dialog>
+
+  <div id="screensaver" class="screensaver" role="dialog" aria-modal="true" aria-label="РЎРєСЂРёРЅСЃРµР№РІРµСЂ Р°СЂС‚РѕРІ РјРµСЃС‚РЅРѕСЃС‚Рё" hidden>
+    <div class="ss-stage">
+      <div class="ss-slide is-a">
+        <div class="ss-bg"></div>
+        <div class="ss-frame"><img class="ss-fg" alt="" draggable="false"></div>
+      </div>
+      <div class="ss-slide is-b">
+        <div class="ss-bg"></div>
+        <div class="ss-frame"><img class="ss-fg" alt="" draggable="false"></div>
+      </div>
+    </div>
+    <div class="ss-vignette" aria-hidden="true"></div>
+    <div class="ss-hud">
+      <div class="ss-meta">
+        <span id="ss-roman" class="ss-roman">I</span>
+        <span id="ss-title" class="ss-title">РџРµСЂРµРІР°Р» РљРѕСЂРѕР»СЏ</span>
+      </div>
+      <span id="ss-hint" class="ss-hint">РќР°Р¶РјРёС‚Рµ РІ Р»СЋР±РѕРј РјРµСЃС‚Рµ РёР»Рё Р»СЋР±СѓСЋ РєР»Р°РІРёС€Сѓ, С‡С‚РѕР±С‹ РІРµСЂРЅСѓС‚СЊСЃСЏ</span>
+    </div>
+  </div>
+
+  <div id="start-menu" class="start-menu" role="dialog" aria-modal="true" aria-label="Р“Р»Р°РІРЅРѕРµ РјРµРЅСЋ" hidden>
+    <div class="menu-parallax-stage" aria-hidden="true">
+      <div id="menu-bg-layer" class="menu-bg-layer"></div>
+      <div id="menu-mist-layer" class="menu-mist-layer"></div>
+      <div class="menu-vignette"></div>
+    </div>
+    <div class="menu-content">
+      <div class="menu-hero-column">
+        <div id="menu-logo-wrap" class="menu-logo-wrap">
+          <img id="menu-logo-img" class="menu-logo-img" alt="РћСЃРєРІРµСЂРЅС‘РЅРЅС‹Р№ Р“СЂР°Р°Р»СЊ: РљРѕСЂРѕР»Рё РєСЂР°С…Р°" draggable="false">
+        </div>
+        <p class="menu-tagline">РРЅС‚РµСЂР°РєС‚РёРІРЅС‹Р№ Р–СѓСЂРЅР°Р» РёСЃСЃР»РµРґРѕРІР°РЅРёР№, РљРЅРёРіР° СЃРµРєСЂРµС‚РѕРІ, РѕР·РІСѓС‡РєР° РїСЂРµРґС‹СЃС‚РѕСЂРёР№ Рё СЃРїСѓС‚РЅРёРє РІР°С€РµР№ РєР°РјРїР°РЅРёРё РЅР° Р·РµРјР»СЏС… Р—Р°РїР°РґРЅРѕРіРѕ РђРІР°Р»РѕРЅР°.</p>
+        <div class="menu-meta-foot">
+          <span>4 СЃР»РѕС‚Р° СЃРѕС…СЂР°РЅРµРЅРёР№ В· Р»РѕРєР°Р»СЊРЅРѕРµ С…СЂР°РЅРёР»РёС‰Рµ + JSON-Р±СЌРєР°Рї</span>
+          <span id="menu-version" class="menu-version-pill" hidden></span>
+        </div>
+      </div>
+      <div class="menu-panel">
+        <div id="menu-panel-body"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="party-screen" class="party-screen" role="dialog" aria-modal="true" aria-label="Р’С‹Р±РѕСЂ РѕС‚СЂСЏРґР° РіРµСЂРѕРµРІ" hidden>
+    <div id="party-bg-layer" class="party-bg-layer" aria-hidden="true"></div>
+    <div id="party-screen-body" class="party-screen-body"></div>
+  </div>
+
+  <dialog id="hero-dialog" class="modal-dialog hero-dialog" aria-labelledby="hero-modal-title">
+    <div class="cmp-modal-shell">
+      <div class="cmp-modal-head">
+        <div class="cmp-modal-titles">
+          <p id="hero-modal-eyebrow" class="cmp-modal-eyebrow">Р“РµСЂРѕР№</p>
+          <h2 id="hero-modal-title" class="cmp-modal-title">Р“РµСЂРѕР№</h2>
+        </div>
+        <button id="hero-modal-close" type="button" class="btn-ghost btn-icon" aria-label="Р—Р°РєСЂС‹С‚СЊ РѕРєРЅРѕ РіРµСЂРѕСЏ">вњ•</button>
+      </div>
+      <div class="hero-modal-bar">
+        <div id="hero-modal-switcher" class="hero-switcher-row" role="group" aria-label="РџРµСЂРµРєР»СЋС‡РµРЅРёРµ РіРµСЂРѕСЏ"></div>
+        <div class="segmented" role="tablist" aria-label="Р Р°Р·РґРµР»С‹ РіРµСЂРѕСЏ">
+          <button type="button" class="hero-modal-tab sp-tab-btn" data-hero-tab="board" role="tab" aria-selected="true">рџ›Ў РџР»Р°РЅС€РµС‚</button>
+          <button type="button" class="hero-modal-tab sp-tab-btn" data-hero-tab="backstory" role="tab" aria-selected="false">рџ“њ РџСЂРµРґС‹СЃС‚РѕСЂРёСЏ</button>
+        </div>
+      </div>
+      <div id="hero-modal-body" class="cmp-modal-body"></div>
+    </div>
+  </dialog>
+
+  <dialog id="save-panel-dialog" class="modal-dialog save-panel-dialog" aria-label="РџР°РЅРµР»СЊ СЃРѕС…СЂР°РЅРµРЅРёСЏ РєР°РјРїР°РЅРёРё">
+    <div class="cmp-modal-shell">
+      <div class="cmp-modal-head">
+        <div class="sp-head-left">
+          <span id="sp-slot-tag" class="sp-slot-tag">РЎР»РѕС‚ 1</span>
+          <input id="sp-campaign-name" type="text" class="sp-campaign-name-input" placeholder="РќР°Р·РІР°РЅРёРµ РєР°РјРїР°РЅРёРё" maxlength="50" aria-label="РќР°Р·РІР°РЅРёРµ РєР°РјРїР°РЅРёРё">
+        </div>
+        <div class="sp-head-right">
+          <div class="sp-day-ctrl" role="group" aria-label="РўРµРєСѓС‰РёР№ РґРµРЅСЊ">
+            <button id="sp-day-dec" type="button" class="sp-sbtn" title="РЈРјРµРЅСЊС€РёС‚СЊ РґРµРЅСЊ">в€’</button>
+            <span id="sp-day-val" class="sp-day-val">Р”РµРЅСЊ 1</span>
+            <button id="sp-day-inc" type="button" class="sp-sbtn" title="РЈРІРµР»РёС‡РёС‚СЊ РґРµРЅСЊ">+</button>
+          </div>
+          <button id="sp-to-menu" type="button" class="btn-ghost btn-compact">в° Р’ РјРµРЅСЋ</button>
+          <button id="sp-close" type="button" class="btn-ghost btn-icon" aria-label="Р—Р°РєСЂС‹С‚СЊ РїР°РЅРµР»СЊ СЃРѕС…СЂР°РЅРµРЅРёСЏ">вњ•</button>
+        </div>
+      </div>
+      <div class="sp-tabs-bar" role="tablist" aria-label="Р Р°Р·РґРµР»С‹ РїР°РЅРµР»Рё СЃРѕС…СЂР°РЅРµРЅРёСЏ">
+        <button type="button" class="sp-tab-btn" data-sp-tab="summary" role="tab" aria-selected="true">вљ” РЎРІРѕРґРєР° РѕС‚СЂСЏРґР°</button>
+        <button type="button" class="sp-tab-btn" data-sp-tab="hero" role="tab" aria-selected="false">рџ›Ў Р›РёСЃС‚ РіРµСЂРѕСЏ</button>
+        <button type="button" class="sp-tab-btn" data-sp-tab="locations" role="tab" aria-selected="false">рџ—є Р›РѕРєР°С†РёРё</button>
+        <button type="button" class="sp-tab-btn" data-sp-tab="campaign" role="tab" aria-selected="false">рџ“– РљР°РјРїР°РЅРёСЏ</button>
+      </div>
+      <div id="sp-body" class="cmp-modal-body"></div>
+    </div>
+  </dialog>
+
+  <dialog id="stats-dialog" class="modal-dialog stats-dialog" aria-labelledby="stats-dialog-title">
+    <div class="cmp-modal-shell">
+      <div class="cmp-modal-head">
+        <div class="cmp-modal-titles">
+          <p class="cmp-modal-eyebrow">Р—Р°РїР°РґРЅС‹Р№ РђРІР°Р»РѕРЅ</p>
+          <h2 id="stats-dialog-title" class="cmp-modal-title">РЎС‚Р°С‚РёСЃС‚РёРєР° РєР°РјРїР°РЅРёР№</h2>
+        </div>
+        <button id="stats-close" type="button" class="btn-ghost btn-icon" aria-label="Р—Р°РєСЂС‹С‚СЊ СЃС‚Р°С‚РёСЃС‚РёРєСѓ">вњ•</button>
+      </div>
+      <div id="stats-dialog-body" class="cmp-modal-body"></div>
+    </div>
+  </dialog>
+
+  <dialog id="next-day-dialog" class="modal-dialog next-day-dialog" aria-labelledby="next-day-title">
+    <div class="cmp-modal-shell">
+      <div class="cmp-modal-head">
+        <div class="cmp-modal-titles">
+          <p id="next-day-eyebrow" class="cmp-modal-eyebrow">РљРѕРЅРµС† РґРЅСЏ Рё РѕС‚РґС‹С…</p>
+          <h2 id="next-day-title" class="cmp-modal-title">РџРµСЂРµС…РѕРґ Рє СЃР»РµРґСѓСЋС‰РµРјСѓ РґРЅСЋ</h2>
+        </div>
+        <button id="next-day-close" type="button" class="btn-ghost btn-icon" aria-label="Р—Р°РєСЂС‹С‚СЊ РѕРєРЅРѕ РєРѕРЅС†Р° РґРЅСЏ">вњ•</button>
+      </div>
+      <div id="next-day-body" class="cmp-modal-body"></div>
+    </div>
+  </dialog>
+</body>
+</html>
