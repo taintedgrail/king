@@ -4,22 +4,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>РћСЃРєРІРµСЂРЅС‘РЅРЅС‹Р№ Р“СЂР°Р°Р»СЊ В· РљРѕСЂРѕР»Рё РєСЂР°С…Р°</title>
+  <title>Осквернённый Грааль · Короли краха</title>
   <link rel="manifest" href="manifest.webmanifest">
   <meta name="theme-color" content="#14110f">
   <link rel="stylesheet" href="app.min.css">
-  <script>window.__GRAAL_RELEASE__={"mode":"web","packDir":"packs","coreFile":"c29c5146a78.pak","salt":"c9c6aa2ebb1d7488e58039e0","k":[[244,59,246,244,148,232,224,161],[242,12,56,192,241,47,40,228],[87,216,225,62,165,137,131,62],[17,153,103,71,192,91,21,176]],"m":[152,12,137,221,205,106,99,147,107,188,62,120,91,235,22,42,79,117,88,98,62,33,204,210,191,127,29,147,2,208,130,103],"domains":[],"cacheName":"graal-reader-v1.0.0-b7"};</script>
+  <script>window.__GRAAL_RELEASE__={"mode":"web","packDir":"packs","coreFile":"c527d0316eb.pak","salt":"6671c29e9010020660ff252c","k":[[92,200,153,253,159,232,88,217],[71,21,117,146,243,146,64,141],[168,29,88,9,12,102,95,223],[98,147,135,104,69,133,136,239]],"m":[75,26,76,172,75,45,209,82,64,195,44,216,30,72,114,5,8,232,80,194,121,146,232,2,229,25,204,154,251,104,40,95],"domains":["taintedgrail.github.io"],"cacheName":"graal-reader-v1.0.0-b7"};</script>
   <script src="app.min.js" defer></script>
 </head>
 <body>
-  <div id="boot-screen" class="boot-screen" role="status" aria-live="polite" aria-label="Р—Р°РіСЂСѓР·РєР° СЂРµСЃСѓСЂСЃРѕРІ">
+  <div id="boot-screen" class="boot-screen" role="status" aria-live="polite" aria-label="Загрузка ресурсов">
     <canvas id="boot-canvas" class="boot-canvas" aria-hidden="true"></canvas>
     <div class="boot-mist boot-mist-a" aria-hidden="true"></div>
     <div class="boot-mist boot-mist-b" aria-hidden="true"></div>
     <div class="boot-inner">
-      <p class="boot-eyebrow">РћСЃРєРІРµСЂРЅС‘РЅРЅС‹Р№ Р“СЂР°Р°Р»СЊ В· РљРѕСЂРѕР»Рё РєСЂР°С…Р°</p>
+      <p class="boot-eyebrow">Осквернённый Грааль · Короли краха</p>
       <div class="boot-menhir-stage">
-        <button id="boot-menhir-btn" type="button" class="boot-menhir-btn" title="РќР°Р¶РјРёС‚Рµ, С‡С‚РѕР±С‹ СЂР°Р·Р¶РµС‡СЊ РїР»Р°РјСЏ РјРµРЅРіРёСЂР° (РёР»Рё РєР»Р°РІРёС€Р° РџСЂРѕР±РµР»)" aria-label="Р Р°Р·Р¶РµС‡СЊ РїР»Р°РјСЏ РјРµРЅРіРёСЂР°">
+        <button id="boot-menhir-btn" type="button" class="boot-menhir-btn" title="Нажмите, чтобы разжечь пламя менгира (или клавиша Пробел)" aria-label="Разжечь пламя менгира">
           <svg class="boot-menhir-svg" viewBox="0 0 220 220" width="220" height="220" aria-hidden="true">
             <defs>
               <radialGradient id="boot-core-glow" cx="50%" cy="54%" r="48%">
@@ -65,29 +65,29 @@
             <circle class="boot-flame-dot" cx="110" cy="114" r="4.5" fill="#fff0c8"/>
           </svg>
         </button>
-        <span id="boot-stoke-badge" class="boot-stoke-badge" hidden>РџР»Р°РјСЏ РјРµРЅРіРёСЂР°: вњ¦ 0</span>
+        <span id="boot-stoke-badge" class="boot-stoke-badge" hidden>Пламя менгира: ✦ 0</span>
       </div>
-      <h2 id="boot-title" class="boot-title">Р—Р°Р¶РёРіР°РµРј РјРµРЅРіРёСЂвЂ¦</h2>
-      <p id="boot-stage" class="boot-stage">РџСЂРѕР±СѓР¶РґР°РµРј С…СЂРѕРЅРёРєРё Р—Р°РїР°РґРЅРѕРіРѕ РђРІР°Р»РѕРЅР°вЂ¦</p>
+      <h2 id="boot-title" class="boot-title">Зажигаем менгир…</h2>
+      <p id="boot-stage" class="boot-stage">Пробуждаем хроники Западного Авалона…</p>
       <div class="boot-progress-wrap">
         <div class="boot-progress-track">
           <div id="boot-progress-fill" class="boot-progress-fill"></div>
         </div>
         <div class="boot-progress-meta">
           <span id="boot-percent" class="boot-percent">0%</span>
-          <span id="boot-detail" class="boot-detail">РџРѕРґРіРѕС‚РѕРІРєР°вЂ¦</span>
+          <span id="boot-detail" class="boot-detail">Подготовка…</span>
         </div>
       </div>
       <div id="boot-lore-box" class="boot-lore-box">
-        <p id="boot-lore-text" class="boot-lore-text">РџРѕРєР° РіРѕСЂРёС‚ РјРµРЅРіРёСЂ, РњР°СЂРµРІРѕ РѕС‚СЃС‚СѓРїР°РµС‚ вЂ” РЅРѕ РЅРё РѕРґРёРЅ РѕРіРѕРЅСЊ РІ Р—Р°РїР°РґРЅРѕРј РђРІР°Р»РѕРЅРµ РЅРµ РІРµС‡РµРЅ.</p>
+        <p id="boot-lore-text" class="boot-lore-text">Пока горит менгир, Марево отступает — но ни один огонь в Западном Авалоне не вечен.</p>
         <div class="boot-lore-foot">
-          <span class="boot-hint">РќР°Р¶РјРёС‚Рµ РЅР° РјРµРЅРіРёСЂ РёР»Рё РІРѕРґРёС‚Рµ РєСѓСЂСЃРѕСЂРѕРј, С‡С‚РѕР±С‹ СЂР°СЃСЃРµСЏС‚СЊ РњР°СЂРµРІРѕ</span>
-          <button id="boot-lore-next" type="button" class="boot-lore-next">Р•С‰С‘ РїСЂРµРґР°РЅРёРµ в†’</button>
+          <span class="boot-hint">Нажмите на менгир или водите курсором, чтобы рассеять Марево</span>
+          <button id="boot-lore-next" type="button" class="boot-lore-next">Ещё предание →</button>
         </div>
       </div>
       <div id="boot-error" class="boot-error" hidden>
         <p id="boot-error-text"></p>
-        <button id="boot-retry" type="button" class="btn-primary">РџРѕРІС‚РѕСЂРёС‚СЊ Р·Р°РіСЂСѓР·РєСѓ</button>
+        <button id="boot-retry" type="button" class="btn-primary">Повторить загрузку</button>
       </div>
     </div>
   </div>
@@ -99,160 +99,160 @@
   <header class="site-header">
     <div class="header-inner">
       <div class="brand">
-        <p class="eyebrow">РљРѕСЂРѕР»Рё РєСЂР°С…Р°</p>
-        <h1>РћСЃРєРІРµСЂРЅС‘РЅРЅС‹Р№ Р“СЂР°Р°Р»СЊ</h1>
-        <p class="subtitle">Р–СѓСЂРЅР°Р» РёСЃСЃР»РµРґРѕРІР°РЅРёР№ Рё РљРЅРёРіР° СЃРµРєСЂРµС‚РѕРІ</p>
+        <p class="eyebrow">Короли краха</p>
+        <h1>Осквернённый Грааль</h1>
+        <p class="subtitle">Журнал исследований и Книга секретов</p>
       </div>
-      <div class="toolbar" role="toolbar" aria-label="Р‘С‹СЃС‚СЂС‹Рµ РёРЅСЃС‚СЂСѓРјРµРЅС‚С‹">
-        <button id="menu-btn" type="button" class="tool-btn" title="РћС‚РєСЂС‹С‚СЊ РіР»Р°РІРЅРѕРµ РјРµРЅСЋ Рё СЃР»РѕС‚С‹ СЃРѕС…СЂР°РЅРµРЅРёР№">
-          <span class="tool-icon" aria-hidden="true">в°</span>
-          <span class="tool-label">РњРµРЅСЋ</span>
+      <div class="toolbar" role="toolbar" aria-label="Быстрые инструменты">
+        <button id="menu-btn" type="button" class="tool-btn" title="Открыть главное меню и слоты сохранений">
+          <span class="tool-icon" aria-hidden="true">☰</span>
+          <span class="tool-label">Меню</span>
         </button>
-        <button id="save-panel-btn" type="button" class="tool-btn" aria-haspopup="dialog" aria-controls="save-panel-dialog" title="РћС‚РєСЂС‹С‚СЊ РїР°РЅРµР»СЊ СЃРѕС…СЂР°РЅРµРЅРёСЏ РѕС‚СЂСЏРґР° Рё РєР°РјРїР°РЅРёРё">
-          <span class="tool-icon" aria-hidden="true">рџ’ѕ</span>
-          <span class="tool-label">РЎРµР№РІ</span>
-          <span id="save-panel-badge" class="badge badge-subtle" hidden>РЎ1 В· Р”1</span>
+        <button id="save-panel-btn" type="button" class="tool-btn" aria-haspopup="dialog" aria-controls="save-panel-dialog" title="Открыть панель сохранения отряда и кампании">
+          <span class="tool-icon" aria-hidden="true">💾</span>
+          <span class="tool-label">Сейв</span>
+          <span id="save-panel-badge" class="badge badge-subtle" hidden>С1 · Д1</span>
         </button>
-        <button id="world-map-btn" type="button" class="tool-btn" aria-haspopup="dialog" aria-controls="world-map-dialog" title="РћС‚РєСЂС‹С‚СЊ РѕР±С‰СѓСЋ РєР°СЂС‚Сѓ РђРІР°Р»РѕРЅР°">
-          <span class="tool-icon" aria-hidden="true">рџ—є</span>
-          <span class="tool-label">РљР°СЂС‚Р°</span>
+        <button id="world-map-btn" type="button" class="tool-btn" aria-haspopup="dialog" aria-controls="world-map-dialog" title="Открыть общую карту Авалона">
+          <span class="tool-icon" aria-hidden="true">🗺</span>
+          <span class="tool-label">Карта</span>
         </button>
-        <button id="region-btn" type="button" class="tool-btn" aria-haspopup="dialog" aria-controls="region-dialog" title="РћС‚РєСЂС‹С‚СЊ РєР°СЂС‚Сѓ С‚РµРєСѓС‰РµР№ РјРµСЃС‚РЅРѕСЃС‚Рё">
-          <span class="tool-icon" aria-hidden="true">рџ§­</span>
-          <span class="tool-label">РњРµСЃС‚РЅРѕСЃС‚СЊ</span>
+        <button id="region-btn" type="button" class="tool-btn" aria-haspopup="dialog" aria-controls="region-dialog" title="Открыть карту текущей местности">
+          <span class="tool-icon" aria-hidden="true">🧭</span>
+          <span class="tool-label">Местность</span>
           <span id="region-badge" class="badge badge-subtle" hidden>I</span>
         </button>
         <button id="achievements-btn" type="button" class="tool-btn" aria-haspopup="dialog" aria-controls="achievements-drawer">
-          <span class="tool-label">Р”РѕСЃС‚РёР¶РµРЅРёСЏ</span>
+          <span class="tool-label">Достижения</span>
           <span id="achievements-badge" class="badge" hidden>0</span>
         </button>
-        <button id="theme-toggle" type="button" class="tool-btn" title="РџРµСЂРµРєР»СЋС‡РёС‚СЊ С‚РµРјСѓ (РќРѕС‡РЅРѕР№ СЃС‚РѕР» / РџРµСЂРіР°РјРµРЅС‚)">
-          <span id="theme-label" class="tool-label">РќРѕС‡РЅРѕР№ СЃС‚РѕР»</span>
+        <button id="theme-toggle" type="button" class="tool-btn" title="Переключить тему (Ночной стол / Пергамент)">
+          <span id="theme-label" class="tool-label">Ночной стол</span>
         </button>
         <button id="settings-btn" type="button" class="tool-btn" aria-expanded="false" aria-controls="settings-panel">
-          <span class="tool-label">РќР°СЃС‚СЂРѕР№РєРё</span>
+          <span class="tool-label">Настройки</span>
         </button>
       </div>
     </div>
   </header>
 
   <main>
-    <section class="controls" aria-label="РќР°РІРёРіР°С†РёСЏ Рё С„РёР»СЊС‚СЂС‹">
+    <section class="controls" aria-label="Навигация и фильтры">
       <form id="open-form" class="open-form">
         <label class="field-book">
-          <span class="field-label">РСЃС‚РѕС‡РЅРёРє</span>
+          <span class="field-label">Источник</span>
           <select id="book">
-            <option value="journal">Р–СѓСЂРЅР°Р»</option>
-            <option value="secrets">РљРЅРёРіР° СЃРµРєСЂРµС‚РѕРІ</option>
+            <option value="journal">Журнал</option>
+            <option value="secrets">Книга секретов</option>
           </select>
         </label>
         <label class="field-number number-label">
-          <span class="field-label">РќРѕРјРµСЂ</span>
-          <input id="number" type="text" placeholder="103, 103-Р‘ РёР»Рё 132-Р’" autocomplete="off" required aria-describedby="number-help">
+          <span class="field-label">Номер</span>
+          <input id="number" type="text" placeholder="103, 103-Б или 132-В" autocomplete="off" required aria-describedby="number-help">
         </label>
-        <button id="open-button" type="submit" class="btn-primary" disabled>РћС‚РєСЂС‹С‚СЊ</button>
+        <button id="open-button" type="submit" class="btn-primary" disabled>Открыть</button>
       </form>
-      <p id="number-help" class="help-text muted">Р–СѓСЂРЅР°Р»: РЅРѕРјРµСЂ РєР°СЂС‚С‹, РЅР°РїСЂРёРјРµСЂ 103, 103-Р‘, 132-Р’. РљРЎ: 1вЂ“1200. Enter РѕС‚РєСЂС‹РІР°РµС‚ РЅРѕРІСѓСЋ С†РµРїРѕС‡РєСѓ.</p>
+      <p id="number-help" class="help-text muted">Журнал: номер карты, например 103, 103-Б, 132-В. КС: 1–1200. Enter открывает новую цепочку.</p>
 
-      <div id="recent-bar" class="recent-bar" aria-label="РќРµРґР°РІРЅРёРµ Р»РѕРєР°С†РёРё" hidden></div>
+      <div id="recent-bar" class="recent-bar" aria-label="Недавние локации" hidden></div>
 
       <div class="quick-bar">
-        <div class="filter-pills" role="group" aria-label="РЎРІРµС‚РѕС„РёР»СЊС‚СЂС‹ Рё РѕР·РІСѓС‡РєР°">
-          <label class="pill pill-red"><input id="filter-red" type="checkbox"> <span>РљСЂР°СЃРЅС‹Р№ С„РёР»СЊС‚СЂ</span></label>
-          <label class="pill pill-blue"><input id="filter-blue" type="checkbox"> <span>РЎРёРЅРёР№ С„РёР»СЊС‚СЂ</span></label>
-          <label class="pill pill-audio"><input id="autoplay-quick" type="checkbox"> <span>РђРІС‚РѕРѕР·РІСѓС‡РєР°</span></label>
+        <div class="filter-pills" role="group" aria-label="Светофильтры и озвучка">
+          <label class="pill pill-red"><input id="filter-red" type="checkbox"> <span>Красный фильтр</span></label>
+          <label class="pill pill-blue"><input id="filter-blue" type="checkbox"> <span>Синий фильтр</span></label>
+          <label class="pill pill-audio"><input id="autoplay-quick" type="checkbox"> <span>Автоозвучка</span></label>
         </div>
         <div class="chain-actions">
-          <button id="step-back" type="button" class="btn-ghost" disabled title="РћС‚РјРµРЅРёС‚СЊ РїРѕСЃР»РµРґРЅРёР№ С€Р°Рі С†РµРїРѕС‡РєРё">РЁР°Рі РЅР°Р·Р°Рґ</button>
-          <button id="reset" type="button" class="btn-ghost">РЎР±СЂРѕСЃРёС‚СЊ</button>
+          <button id="step-back" type="button" class="btn-ghost" disabled title="Отменить последний шаг цепочки">Шаг назад</button>
+          <button id="reset" type="button" class="btn-ghost">Сбросить</button>
         </div>
       </div>
 
       <div id="settings-panel" class="settings-panel" hidden>
         <div class="settings-grid">
           <div class="setting-group">
-            <span class="setting-title">Р Р°Р·РјРµСЂ С‚РµРєСЃС‚Р°</span>
-            <div class="segmented" role="group" aria-label="Р Р°Р·РјРµСЂ С€СЂРёС„С‚Р°">
-              <button type="button" class="font-btn" data-font-step="0" aria-pressed="false">Aв€’</button>
+            <span class="setting-title">Размер текста</span>
+            <div class="segmented" role="group" aria-label="Размер шрифта">
+              <button type="button" class="font-btn" data-font-step="0" aria-pressed="false">A−</button>
               <button type="button" class="font-btn" data-font-step="1" aria-pressed="true">A</button>
               <button type="button" class="font-btn" data-font-step="2" aria-pressed="false">A+</button>
               <button type="button" class="font-btn" data-font-step="3" aria-pressed="false">A++</button>
             </div>
           </div>
           <div class="setting-group">
-            <span class="setting-title">РЎРєРѕСЂРѕСЃС‚СЊ РѕР·РІСѓС‡РєРё</span>
-            <div class="segmented" role="group" aria-label="РЎРєРѕСЂРѕСЃС‚СЊ РѕР·РІСѓС‡РєРё">
-              <button type="button" class="speed-btn" data-speed="0.85" aria-pressed="false">0.85Г—</button>
-              <button type="button" class="speed-btn" data-speed="1" aria-pressed="true">1Г—</button>
-              <button type="button" class="speed-btn" data-speed="1.15" aria-pressed="false">1.15Г—</button>
-              <button type="button" class="speed-btn" data-speed="1.25" aria-pressed="false">1.25Г—</button>
-              <button type="button" class="speed-btn" data-speed="1.5" aria-pressed="false">1.5Г—</button>
+            <span class="setting-title">Скорость озвучки</span>
+            <div class="segmented" role="group" aria-label="Скорость озвучки">
+              <button type="button" class="speed-btn" data-speed="0.85" aria-pressed="false">0.85×</button>
+              <button type="button" class="speed-btn" data-speed="1" aria-pressed="true">1×</button>
+              <button type="button" class="speed-btn" data-speed="1.15" aria-pressed="false">1.15×</button>
+              <button type="button" class="speed-btn" data-speed="1.25" aria-pressed="false">1.25×</button>
+              <button type="button" class="speed-btn" data-speed="1.5" aria-pressed="false">1.5×</button>
             </div>
           </div>
           <div class="setting-group setting-checks">
-            <span class="setting-title">РџР°СЂС‚РёСЏ Рё РѕР·РІСѓС‡РєР°</span>
-            <label class="check-row"><input id="autoplay-audio" type="checkbox"> <span>РђРІС‚РѕРІРѕСЃРїСЂРѕРёР·РІРµРґРµРЅРёРµ РѕР·РІСѓС‡РєРё</span></label>
-            <label class="check-row"><input id="isolute" type="checkbox"> <span>РР·РѕР»СЋС‚ РІ РєРѕРјР°РЅРґРµ</span></label>
-            <label class="check-row"><input id="vision-read" type="checkbox"> <span>Р’РёРґРµРЅРёРµ РїСЂРѕС‡РёС‚Р°РЅРѕ РєРѕРјР°РЅРґРѕР№ (С‚РµРєСѓС‰Р°СЏ Р»РѕРєР°С†РёСЏ)</span></label>
+            <span class="setting-title">Партия и озвучка</span>
+            <label class="check-row"><input id="autoplay-audio" type="checkbox"> <span>Автовоспроизведение озвучки</span></label>
+            <label class="check-row"><input id="isolute" type="checkbox"> <span>Изолют в команде</span></label>
+            <label class="check-row"><input id="vision-read" type="checkbox"> <span>Видение прочитано командой (текущая локация)</span></label>
           </div>
           <div class="setting-group setting-screensaver">
-            <span class="setting-title">РђС‚РјРѕСЃС„РµСЂР° Рё СЃРєСЂРёРЅСЃРµР№РІРµСЂ</span>
-            <label class="check-row"><input id="art-backdrop-toggle" type="checkbox"> <span>Р¤РѕРЅРѕРІС‹Рµ Р°СЂС‚С‹ РјРµСЃС‚РЅРѕСЃС‚Рё</span></label>
-            <label class="check-row"><input id="screensaver-enabled" type="checkbox"> <span>РЎРєСЂРёРЅСЃРµР№РІРµСЂ РїСЂРё Р±РµР·РґРµР№СЃС‚РІРёРё</span></label>
+            <span class="setting-title">Атмосфера и скринсейвер</span>
+            <label class="check-row"><input id="art-backdrop-toggle" type="checkbox"> <span>Фоновые арты местности</span></label>
+            <label class="check-row"><input id="screensaver-enabled" type="checkbox"> <span>Скринсейвер при бездействии</span></label>
             <div id="screensaver-slider-wrap" class="slider-row">
               <div class="slider-head">
-                <label for="screensaver-minutes" class="muted">Р—Р°РґРµСЂР¶РєР° РїРѕРєР°Р·Р°</label>
-                <strong id="screensaver-value" class="slider-value">3 РјРёРЅ</strong>
+                <label for="screensaver-minutes" class="muted">Задержка показа</label>
+                <strong id="screensaver-value" class="slider-value">3 мин</strong>
               </div>
-              <input id="screensaver-minutes" type="range" min="1" max="10" step="1" value="3" aria-label="Р§РµСЂРµР· СЃРєРѕР»СЊРєРѕ РјРёРЅСѓС‚ РІРєР»СЋС‡Р°С‚СЊ СЃРєСЂРёРЅСЃРµР№РІРµСЂ">
+              <input id="screensaver-minutes" type="range" min="1" max="10" step="1" value="3" aria-label="Через сколько минут включать скринсейвер">
               <div class="slider-ticks muted" aria-hidden="true">
-                <span>1 РјРёРЅ</span>
-                <span>5 РјРёРЅ</span>
-                <span>10 РјРёРЅ</span>
+                <span>1 мин</span>
+                <span>5 мин</span>
+                <span>10 мин</span>
               </div>
             </div>
-            <button id="screensaver-preview" type="button" class="btn-ghost btn-compact">РџРѕРєР°Р·Р°С‚СЊ СЃРєСЂРёРЅСЃРµР№РІРµСЂ СЃРµР№С‡Р°СЃ</button>
+            <button id="screensaver-preview" type="button" class="btn-ghost btn-compact">Показать скринсейвер сейчас</button>
           </div>
         </div>
       </div>
 
-      <p id="isolute-warning" class="warning" hidden>РР·РѕР»СЋС‚ РІ РєРѕРјР°РЅРґРµ: С‡С‚РµРЅРёРµ РІРёРґРµРЅРёР№ РІ Р»РѕРєР°С†РёСЏС… РѕР±СЏР·Р°С‚РµР»СЊРЅРѕ. РЎРІРµСЂСЏР№С‚РµСЃСЊ СЃ РѕСЂРёРіРёРЅР°Р»РѕРј. РџРµСЂРµРєР»СЋС‡Р°С‚РµР»СЊ РЅРµ РґРѕР±Р°РІР»СЏРµС‚ РїРµС‡Р°С‚СЊ Рё РЅРµ РѕС‚РјРµС‡Р°РµС‚ РІРёРґРµРЅРёРµ РїСЂРѕС‡РёС‚Р°РЅРЅС‹Рј.</p>
+      <p id="isolute-warning" class="warning" hidden>Изолют в команде: чтение видений в локациях обязательно. Сверяйтесь с оригиналом. Переключатель не добавляет печать и не отмечает видение прочитанным.</p>
     </section>
 
-    <p id="message" class="status-line muted" role="status" aria-live="polite">Р—Р°РіСЂСѓР·РєР° РёРЅРґРµРєСЃР°вЂ¦</p>
-    <section id="vision-controls" aria-label="Р’РёРґРµРЅРёРµ Р»РѕРєР°С†РёРё" hidden></section>
-    <nav id="history" aria-label="РСЃС‚РѕСЂРёСЏ С†РµРїРѕС‡РєРё"></nav>
-    <section id="chain" aria-label="РџРѕС€Р°РіРѕРІРѕРµ С‡С‚РµРЅРёРµ"></section>
-    <noscript><p class="warning">Р”Р»СЏ С‡С‚РµРЅРёСЏ РЅСѓР¶РµРЅ JavaScript. Р’РєР»СЋС‡РёС‚Рµ JavaScript РІ РЅР°СЃС‚СЂРѕР№РєР°С… Р±СЂР°СѓР·РµСЂР° Рё РѕР±РЅРѕРІРёС‚Рµ СЃС‚СЂР°РЅРёС†Сѓ.</p></noscript>
+    <p id="message" class="status-line muted" role="status" aria-live="polite">Загрузка индекса…</p>
+    <section id="vision-controls" aria-label="Видение локации" hidden></section>
+    <nav id="history" aria-label="История цепочки"></nav>
+    <section id="chain" aria-label="Пошаговое чтение"></section>
+    <noscript><p class="warning">Для чтения нужен JavaScript. Включите JavaScript в настройках браузера и обновите страницу.</p></noscript>
   </main>
 
   <footer class="site-footer">
-    <span class="footer-note">РџСЂРѕРІРµСЂСЏР№С‚Рµ РЅРµСЂР°Р·РѕР±СЂР°РЅРЅС‹Рµ РїСЂР°РІРёР»Р° РїРѕ РѕСЂРёРіРёРЅР°Р»Сѓ. РџСЂРёР»РѕР¶РµРЅРёРµ РЅРµ РјРµРЅСЏРµС‚ СЃРѕСЃС‚РѕСЏРЅРёРµ РїР°СЂС‚РёРё Рё РЅРµ СЃРїРёСЃС‹РІР°РµС‚ СЂРµСЃСѓСЂСЃС‹.</span>
-    <span id="app-version" class="app-version" title="Р’РµСЂСЃРёСЏ Рё РЅРѕРјРµСЂ СЃР±РѕСЂРєРё С‡РёС‚Р°Р»РєРё" hidden></span>
+    <span class="footer-note">Проверяйте неразобранные правила по оригиналу. Приложение не меняет состояние партии и не списывает ресурсы.</span>
+    <span id="app-version" class="app-version" title="Версия и номер сборки читалки" hidden></span>
   </footer>
 
   <dialog id="confirm-dialog" class="modal-dialog" aria-labelledby="confirm-title">
     <form method="dialog" class="modal-card">
-      <h2 id="confirm-title" class="modal-title">РџРѕРґС‚РІРµСЂР¶РґРµРЅРёРµ</h2>
+      <h2 id="confirm-title" class="modal-title">Подтверждение</h2>
       <p id="confirm-body" class="modal-body"></p>
       <div class="modal-actions">
-        <button id="confirm-cancel" type="button" class="btn-ghost">РћС‚РјРµРЅР°</button>
-        <button id="confirm-ok" type="button" class="btn-primary">РџСЂРѕРґРѕР»Р¶РёС‚СЊ</button>
+        <button id="confirm-cancel" type="button" class="btn-ghost">Отмена</button>
+        <button id="confirm-ok" type="button" class="btn-primary">Продолжить</button>
       </div>
     </form>
   </dialog>
 
   <div id="drawer-backdrop" class="drawer-backdrop" hidden></div>
-  <aside id="hero-rail" class="hero-rail" aria-label="РћС‚СЂСЏРґ РіРµСЂРѕРµРІ" hidden></aside>
+  <aside id="hero-rail" class="hero-rail" aria-label="Отряд героев" hidden></aside>
   <div id="floating-actions" class="floating-actions" hidden>
-    <button id="step-back-fab" type="button" class="floating-step-back" disabled title="РћС‚РјРµРЅРёС‚СЊ РїРѕСЃР»РµРґРЅРёР№ С€Р°Рі С†РµРїРѕС‡РєРё">
-      <span aria-hidden="true">в†¶</span>
-      <span>РЁР°Рі РЅР°Р·Р°Рґ</span>
+    <button id="step-back-fab" type="button" class="floating-step-back" disabled title="Отменить последний шаг цепочки">
+      <span aria-hidden="true">↶</span>
+      <span>Шаг назад</span>
     </button>
   </div>
-  <button id="achievements-tab" type="button" class="achievements-edge-tab" aria-haspopup="dialog" aria-controls="achievements-drawer" title="РћС‚РєСЂС‹С‚СЊ Р»РёСЃС‚ РґРѕСЃС‚РёР¶РµРЅРёР№">
-    <span class="edge-tab-icon" aria-hidden="true">вњ¦</span>
-    <span class="edge-tab-label">Р”РѕСЃС‚РёР¶РµРЅРёСЏ</span>
+  <button id="achievements-tab" type="button" class="achievements-edge-tab" aria-haspopup="dialog" aria-controls="achievements-drawer" title="Открыть лист достижений">
+    <span class="edge-tab-icon" aria-hidden="true">✦</span>
+    <span class="edge-tab-label">Достижения</span>
     <span id="achievements-tab-badge" class="badge" hidden>0</span>
   </button>
 
@@ -265,17 +265,17 @@
         <div id="ach-fx-particles" class="ach-fx-particles"></div>
       </div>
       <div class="ach-modal-content">
-        <p class="ach-modal-eyebrow">РќРѕРІРѕРµ РґРѕСЃС‚РёР¶РµРЅРёРµ</p>
+        <p class="ach-modal-eyebrow">Новое достижение</p>
         <div class="ach-emblem-wrap">
-          <div id="ach-modal-emblem" class="ach-emblem" aria-hidden="true">вњ¦</div>
+          <div id="ach-modal-emblem" class="ach-emblem" aria-hidden="true">✦</div>
         </div>
-        <h2 id="ach-modal-title" class="ach-modal-title">Р”РѕСЃС‚РёР¶РµРЅРёРµ</h2>
+        <h2 id="ach-modal-title" class="ach-modal-title">Достижение</h2>
         <p id="ach-modal-part" class="ach-modal-part"></p>
         <p id="ach-modal-desc" class="ach-modal-desc"></p>
-        <div id="ach-modal-preview" class="ach-modal-preview" aria-label="РЇС‡РµР№РєРё РґРѕСЃС‚РёР¶РµРЅРёСЏ"></div>
+        <div id="ach-modal-preview" class="ach-modal-preview" aria-label="Ячейки достижения"></div>
         <div class="ach-modal-actions">
-          <button id="ach-modal-decline" type="button" class="btn-ghost">РќРµ СЃРµР№С‡Р°СЃ</button>
-          <button id="ach-modal-accept" type="button" class="btn-primary ach-accept-btn">РћС‚РјРµС‚РёС‚СЊ РґРѕСЃС‚РёР¶РµРЅРёРµ</button>
+          <button id="ach-modal-decline" type="button" class="btn-ghost">Не сейчас</button>
+          <button id="ach-modal-accept" type="button" class="btn-primary ach-accept-btn">Отметить достижение</button>
         </div>
       </div>
     </div>
@@ -283,20 +283,20 @@
 
   <aside id="achievements-drawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="achievements-title" hidden>
     <div class="drawer-head">
-      <h2 id="achievements-title">Р›РёСЃС‚ РґРѕСЃС‚РёР¶РµРЅРёР№</h2>
-      <button id="achievements-close" type="button" class="btn-ghost btn-icon" aria-label="Р—Р°РєСЂС‹С‚СЊ">вњ•</button>
+      <h2 id="achievements-title">Лист достижений</h2>
+      <button id="achievements-close" type="button" class="btn-ghost btn-icon" aria-label="Закрыть">✕</button>
     </div>
     <div class="drawer-toolbar">
-      <div class="segmented" role="tablist" aria-label="Р›РёСЃС‚С‹ РґРѕСЃС‚РёР¶РµРЅРёР№">
-        <button type="button" id="ach-tab-main" class="ach-tab" data-sheet="main" role="tab" aria-selected="true">РћСЃРЅРѕРІРЅС‹Рµ</button>
-        <button type="button" id="ach-tab-lost" class="ach-tab" data-sheet="lost_chapters" role="tab" aria-selected="false">РџРѕС‚РµСЂСЏРЅРЅС‹Рµ РіР»Р°РІС‹</button>
+      <div class="segmented" role="tablist" aria-label="Листы достижений">
+        <button type="button" id="ach-tab-main" class="ach-tab" data-sheet="main" role="tab" aria-selected="true">Основные</button>
+        <button type="button" id="ach-tab-lost" class="ach-tab" data-sheet="lost_chapters" role="tab" aria-selected="false">Потерянные главы</button>
       </div>
-      <input id="achievements-search" type="search" placeholder="РџРѕРёСЃРє РґРѕСЃС‚РёР¶РµРЅРёСЏвЂ¦" autocomplete="off">
+      <input id="achievements-search" type="search" placeholder="Поиск достижения…" autocomplete="off">
     </div>
     <div id="achievements-list" class="drawer-body"></div>
     <div class="drawer-foot">
-      <span id="achievements-summary" class="muted">РћС‚РјРµС‡РµРЅРѕ: 0</span>
-      <button id="achievements-reset" type="button" class="btn-ghost">РЎР±СЂРѕСЃРёС‚СЊ РѕС‚РјРµС‚РєРё</button>
+      <span id="achievements-summary" class="muted">Отмечено: 0</span>
+      <button id="achievements-reset" type="button" class="btn-ghost">Сбросить отметки</button>
     </div>
   </aside>
 
@@ -304,23 +304,23 @@
     <div class="map-modal-shell">
       <div class="map-modal-head">
         <div class="map-modal-titles">
-          <p class="map-modal-eyebrow">Р—Р°РїР°РґРЅС‹Р№ РђРІР°Р»РѕРЅ</p>
-          <h2 id="world-map-title" class="map-modal-title">РћР±С‰Р°СЏ РєР°СЂС‚Р°</h2>
+          <p class="map-modal-eyebrow">Западный Авалон</p>
+          <h2 id="world-map-title" class="map-modal-title">Общая карта</h2>
         </div>
         <div class="map-modal-controls">
-          <div class="zoom-controls" role="group" aria-label="РњР°СЃС€С‚Р°Р± РєР°СЂС‚С‹">
-            <button type="button" class="btn-ghost btn-icon zoom-out" title="РЈРјРµРЅСЊС€РёС‚СЊ">в€’</button>
-            <button type="button" class="btn-ghost zoom-reset" title="РџРѕ СЂР°Р·РјРµСЂСѓ РѕРєРЅР°">100%</button>
-            <button type="button" class="btn-ghost btn-icon zoom-in" title="РЈРІРµР»РёС‡РёС‚СЊ">+</button>
+          <div class="zoom-controls" role="group" aria-label="Масштаб карты">
+            <button type="button" class="btn-ghost btn-icon zoom-out" title="Уменьшить">−</button>
+            <button type="button" class="btn-ghost zoom-reset" title="По размеру окна">100%</button>
+            <button type="button" class="btn-ghost btn-icon zoom-in" title="Увеличить">+</button>
           </div>
-          <button id="world-map-close" type="button" class="btn-ghost btn-icon" aria-label="Р—Р°РєСЂС‹С‚СЊ РєР°СЂС‚Сѓ">вњ•</button>
+          <button id="world-map-close" type="button" class="btn-ghost btn-icon" aria-label="Закрыть карту">✕</button>
         </div>
       </div>
       <div id="world-map-stage" class="map-stage" tabindex="0">
         <div class="map-canvas">
-          <img id="world-map-img" class="map-image" alt="РћР±С‰Р°СЏ РєР°СЂС‚Р° Р—Р°РїР°РґРЅРѕРіРѕ РђРІР°Р»РѕРЅР°" draggable="false">
+          <img id="world-map-img" class="map-image" alt="Общая карта Западного Авалона" draggable="false">
         </div>
-        <p class="map-hint muted">РљРѕР»С‘СЃРёРєРѕ РјС‹С€Рё РёР»Рё РєРЅРѕРїРєРё вЂ” РјР°СЃС€С‚Р°Р± В· РїРµСЂРµС‚Р°СЃРєРёРІР°РЅРёРµ вЂ” РѕР±Р·РѕСЂ В· РґРІРѕР№РЅРѕР№ РєР»РёРє вЂ” РїСЂРёР±Р»РёР·РёС‚СЊ</p>
+        <p class="map-hint muted">Колёсико мыши или кнопки — масштаб · перетаскивание — обзор · двойной клик — приблизить</p>
       </div>
     </div>
   </dialog>
@@ -329,33 +329,33 @@
     <div class="map-modal-shell">
       <div class="map-modal-head">
         <div class="map-modal-titles">
-          <p id="region-modal-eyebrow" class="map-modal-eyebrow">РњРµСЃС‚РЅРѕСЃС‚СЊ</p>
-          <h2 id="region-modal-title" class="map-modal-title">РџРµСЂРµРІР°Р» РљРѕСЂРѕР»СЏ</h2>
+          <p id="region-modal-eyebrow" class="map-modal-eyebrow">Местность</p>
+          <h2 id="region-modal-title" class="map-modal-title">Перевал Короля</h2>
         </div>
-        <div id="region-switcher" class="region-switcher" role="tablist" aria-label="РћС‚РєСЂС‹С‚С‹Рµ РјРµСЃС‚РЅРѕСЃС‚Рё" hidden></div>
+        <div id="region-switcher" class="region-switcher" role="tablist" aria-label="Открытые местности" hidden></div>
         <div class="map-modal-controls">
-          <div class="zoom-controls" role="group" aria-label="РњР°СЃС€С‚Р°Р± РєР°СЂС‚С‹ РјРµСЃС‚РЅРѕСЃС‚Рё">
-            <button type="button" class="btn-ghost btn-icon zoom-out" title="РЈРјРµРЅСЊС€РёС‚СЊ">в€’</button>
-            <button type="button" class="btn-ghost zoom-reset" title="РџРѕ СЂР°Р·РјРµСЂСѓ РѕРєРЅР°">100%</button>
-            <button type="button" class="btn-ghost btn-icon zoom-in" title="РЈРІРµР»РёС‡РёС‚СЊ">+</button>
+          <div class="zoom-controls" role="group" aria-label="Масштаб карты местности">
+            <button type="button" class="btn-ghost btn-icon zoom-out" title="Уменьшить">−</button>
+            <button type="button" class="btn-ghost zoom-reset" title="По размеру окна">100%</button>
+            <button type="button" class="btn-ghost btn-icon zoom-in" title="Увеличить">+</button>
           </div>
-          <button id="region-close" type="button" class="btn-ghost btn-icon" aria-label="Р—Р°РєСЂС‹С‚СЊ РѕРєРЅРѕ РјРµСЃС‚РЅРѕСЃС‚Рё">вњ•</button>
+          <button id="region-close" type="button" class="btn-ghost btn-icon" aria-label="Закрыть окно местности">✕</button>
         </div>
       </div>
       <div id="region-map-stage" class="map-stage" tabindex="0">
         <div class="map-canvas">
-          <img id="region-map-img" class="map-image" alt="РљР°СЂС‚Р° РјРµСЃС‚РЅРѕСЃС‚Рё" draggable="false">
+          <img id="region-map-img" class="map-image" alt="Карта местности" draggable="false">
         </div>
-        <p class="map-hint muted">РљРѕР»С‘СЃРёРєРѕ РјС‹С€Рё РёР»Рё РєРЅРѕРїРєРё вЂ” РјР°СЃС€С‚Р°Р± В· РїРµСЂРµС‚Р°СЃРєРёРІР°РЅРёРµ вЂ” РѕР±Р·РѕСЂ В· РґРІРѕР№РЅРѕР№ РєР»РёРє вЂ” РїСЂРёР±Р»РёР·РёС‚СЊ</p>
+        <p class="map-hint muted">Колёсико мыши или кнопки — масштаб · перетаскивание — обзор · двойной клик — приблизить</p>
       </div>
       <div id="region-audio-bar" class="region-audio-bar" hidden>
-        <span class="region-audio-label">рџ”Љ РћР·РІСѓС‡РєР° РјРµСЃС‚РЅРѕСЃС‚Рё</span>
+        <span class="region-audio-label">🔊 Озвучка местности</span>
         <audio id="region-audio" controls preload="auto"></audio>
       </div>
     </div>
   </dialog>
 
-  <div id="screensaver" class="screensaver" role="dialog" aria-modal="true" aria-label="РЎРєСЂРёРЅСЃРµР№РІРµСЂ Р°СЂС‚РѕРІ РјРµСЃС‚РЅРѕСЃС‚Рё" hidden>
+  <div id="screensaver" class="screensaver" role="dialog" aria-modal="true" aria-label="Скринсейвер артов местности" hidden>
     <div class="ss-stage">
       <div class="ss-slide is-a">
         <div class="ss-bg"></div>
@@ -370,13 +370,13 @@
     <div class="ss-hud">
       <div class="ss-meta">
         <span id="ss-roman" class="ss-roman">I</span>
-        <span id="ss-title" class="ss-title">РџРµСЂРµРІР°Р» РљРѕСЂРѕР»СЏ</span>
+        <span id="ss-title" class="ss-title">Перевал Короля</span>
       </div>
-      <span id="ss-hint" class="ss-hint">РќР°Р¶РјРёС‚Рµ РІ Р»СЋР±РѕРј РјРµСЃС‚Рµ РёР»Рё Р»СЋР±СѓСЋ РєР»Р°РІРёС€Сѓ, С‡С‚РѕР±С‹ РІРµСЂРЅСѓС‚СЊСЃСЏ</span>
+      <span id="ss-hint" class="ss-hint">Нажмите в любом месте или любую клавишу, чтобы вернуться</span>
     </div>
   </div>
 
-  <div id="start-menu" class="start-menu" role="dialog" aria-modal="true" aria-label="Р“Р»Р°РІРЅРѕРµ РјРµРЅСЋ" hidden>
+  <div id="start-menu" class="start-menu" role="dialog" aria-modal="true" aria-label="Главное меню" hidden>
     <div class="menu-parallax-stage" aria-hidden="true">
       <div id="menu-bg-layer" class="menu-bg-layer"></div>
       <div id="menu-mist-layer" class="menu-mist-layer"></div>
@@ -385,11 +385,11 @@
     <div class="menu-content">
       <div class="menu-hero-column">
         <div id="menu-logo-wrap" class="menu-logo-wrap">
-          <img id="menu-logo-img" class="menu-logo-img" alt="РћСЃРєРІРµСЂРЅС‘РЅРЅС‹Р№ Р“СЂР°Р°Р»СЊ: РљРѕСЂРѕР»Рё РєСЂР°С…Р°" draggable="false">
+          <img id="menu-logo-img" class="menu-logo-img" alt="Осквернённый Грааль: Короли краха" draggable="false">
         </div>
-        <p class="menu-tagline">РРЅС‚РµСЂР°РєС‚РёРІРЅС‹Р№ Р–СѓСЂРЅР°Р» РёСЃСЃР»РµРґРѕРІР°РЅРёР№, РљРЅРёРіР° СЃРµРєСЂРµС‚РѕРІ, РѕР·РІСѓС‡РєР° РїСЂРµРґС‹СЃС‚РѕСЂРёР№ Рё СЃРїСѓС‚РЅРёРє РІР°С€РµР№ РєР°РјРїР°РЅРёРё РЅР° Р·РµРјР»СЏС… Р—Р°РїР°РґРЅРѕРіРѕ РђРІР°Р»РѕРЅР°.</p>
+        <p class="menu-tagline">Интерактивный Журнал исследований, Книга секретов, озвучка предысторий и спутник вашей кампании на землях Западного Авалона.</p>
         <div class="menu-meta-foot">
-          <span>4 СЃР»РѕС‚Р° СЃРѕС…СЂР°РЅРµРЅРёР№ В· Р»РѕРєР°Р»СЊРЅРѕРµ С…СЂР°РЅРёР»РёС‰Рµ + JSON-Р±СЌРєР°Рї</span>
+          <span>4 слота сохранений · локальное хранилище + JSON-бэкап</span>
           <span id="menu-version" class="menu-version-pill" hidden></span>
         </div>
       </div>
@@ -399,7 +399,7 @@
     </div>
   </div>
 
-  <div id="party-screen" class="party-screen" role="dialog" aria-modal="true" aria-label="Р’С‹Р±РѕСЂ РѕС‚СЂСЏРґР° РіРµСЂРѕРµРІ" hidden>
+  <div id="party-screen" class="party-screen" role="dialog" aria-modal="true" aria-label="Выбор отряда героев" hidden>
     <div id="party-bg-layer" class="party-bg-layer" aria-hidden="true"></div>
     <div id="party-screen-body" class="party-screen-body"></div>
   </div>
@@ -408,44 +408,45 @@
     <div class="cmp-modal-shell">
       <div class="cmp-modal-head">
         <div class="cmp-modal-titles">
-          <p id="hero-modal-eyebrow" class="cmp-modal-eyebrow">Р“РµСЂРѕР№</p>
-          <h2 id="hero-modal-title" class="cmp-modal-title">Р“РµСЂРѕР№</h2>
+          <p id="hero-modal-eyebrow" class="cmp-modal-eyebrow">Герой</p>
+          <h2 id="hero-modal-title" class="cmp-modal-title">Герой</h2>
         </div>
-        <button id="hero-modal-close" type="button" class="btn-ghost btn-icon" aria-label="Р—Р°РєСЂС‹С‚СЊ РѕРєРЅРѕ РіРµСЂРѕСЏ">вњ•</button>
+        <button id="hero-modal-close" type="button" class="btn-ghost btn-icon" aria-label="Закрыть окно героя">✕</button>
       </div>
       <div class="hero-modal-bar">
-        <div id="hero-modal-switcher" class="hero-switcher-row" role="group" aria-label="РџРµСЂРµРєР»СЋС‡РµРЅРёРµ РіРµСЂРѕСЏ"></div>
-        <div class="segmented" role="tablist" aria-label="Р Р°Р·РґРµР»С‹ РіРµСЂРѕСЏ">
-          <button type="button" class="hero-modal-tab sp-tab-btn" data-hero-tab="board" role="tab" aria-selected="true">рџ›Ў РџР»Р°РЅС€РµС‚</button>
-          <button type="button" class="hero-modal-tab sp-tab-btn" data-hero-tab="backstory" role="tab" aria-selected="false">рџ“њ РџСЂРµРґС‹СЃС‚РѕСЂРёСЏ</button>
+        <div id="hero-modal-switcher" class="hero-switcher-row" role="group" aria-label="Переключение героя"></div>
+        <div class="segmented" role="tablist" aria-label="Разделы героя">
+          <button type="button" class="hero-modal-tab sp-tab-btn" data-hero-tab="board" role="tab" aria-selected="true">🛡 Планшет</button>
+          <button type="button" class="hero-modal-tab sp-tab-btn" data-hero-tab="backstory" role="tab" aria-selected="false">📜 Предыстория</button>
         </div>
       </div>
       <div id="hero-modal-body" class="cmp-modal-body"></div>
     </div>
   </dialog>
 
-  <dialog id="save-panel-dialog" class="modal-dialog save-panel-dialog" aria-label="РџР°РЅРµР»СЊ СЃРѕС…СЂР°РЅРµРЅРёСЏ РєР°РјРїР°РЅРёРё">
+  <dialog id="save-panel-dialog" class="modal-dialog save-panel-dialog" aria-label="Панель сохранения кампании">
     <div class="cmp-modal-shell">
       <div class="cmp-modal-head">
         <div class="sp-head-left">
-          <span id="sp-slot-tag" class="sp-slot-tag">РЎР»РѕС‚ 1</span>
-          <input id="sp-campaign-name" type="text" class="sp-campaign-name-input" placeholder="РќР°Р·РІР°РЅРёРµ РєР°РјРїР°РЅРёРё" maxlength="50" aria-label="РќР°Р·РІР°РЅРёРµ РєР°РјРїР°РЅРёРё">
+          <span id="sp-slot-tag" class="sp-slot-tag">Слот 1</span>
+          <input id="sp-campaign-name" type="text" class="sp-campaign-name-input" placeholder="Название кампании" maxlength="50" aria-label="Название кампании">
         </div>
         <div class="sp-head-right">
-          <div class="sp-day-ctrl" role="group" aria-label="РўРµРєСѓС‰РёР№ РґРµРЅСЊ">
-            <button id="sp-day-dec" type="button" class="sp-sbtn" title="РЈРјРµРЅСЊС€РёС‚СЊ РґРµРЅСЊ">в€’</button>
-            <span id="sp-day-val" class="sp-day-val">Р”РµРЅСЊ 1</span>
-            <button id="sp-day-inc" type="button" class="sp-sbtn" title="РЈРІРµР»РёС‡РёС‚СЊ РґРµРЅСЊ">+</button>
+          <div class="sp-day-ctrl" role="group" aria-label="Текущий день">
+            <button id="sp-day-dec" type="button" class="sp-sbtn" title="Уменьшить день">−</button>
+            <span id="sp-day-val" class="sp-day-val">День 1</span>
+            <button id="sp-day-inc" type="button" class="sp-sbtn" title="Увеличить день">+</button>
           </div>
-          <button id="sp-to-menu" type="button" class="btn-ghost btn-compact">в° Р’ РјРµРЅСЋ</button>
-          <button id="sp-close" type="button" class="btn-ghost btn-icon" aria-label="Р—Р°РєСЂС‹С‚СЊ РїР°РЅРµР»СЊ СЃРѕС…СЂР°РЅРµРЅРёСЏ">вњ•</button>
+          <button id="sp-to-menu" type="button" class="btn-ghost btn-compact">☰ В меню</button>
+          <button id="sp-close" type="button" class="btn-ghost btn-icon" aria-label="Закрыть панель сохранения">✕</button>
         </div>
       </div>
-      <div class="sp-tabs-bar" role="tablist" aria-label="Р Р°Р·РґРµР»С‹ РїР°РЅРµР»Рё СЃРѕС…СЂР°РЅРµРЅРёСЏ">
-        <button type="button" class="sp-tab-btn" data-sp-tab="summary" role="tab" aria-selected="true">вљ” РЎРІРѕРґРєР° РѕС‚СЂСЏРґР°</button>
-        <button type="button" class="sp-tab-btn" data-sp-tab="hero" role="tab" aria-selected="false">рџ›Ў Р›РёСЃС‚ РіРµСЂРѕСЏ</button>
-        <button type="button" class="sp-tab-btn" data-sp-tab="locations" role="tab" aria-selected="false">рџ—є Р›РѕРєР°С†РёРё</button>
-        <button type="button" class="sp-tab-btn" data-sp-tab="campaign" role="tab" aria-selected="false">рџ“– РљР°РјРїР°РЅРёСЏ</button>
+      <div class="sp-tabs-bar" role="tablist" aria-label="Разделы панели сохранения">
+        <button type="button" class="sp-tab-btn" data-sp-tab="summary" role="tab" aria-selected="true">⚔ Сводка отряда</button>
+        <button type="button" class="sp-tab-btn" data-sp-tab="hero" role="tab" aria-selected="false">🛡 Лист героя</button>
+        <button type="button" class="sp-tab-btn" data-sp-tab="locations" role="tab" aria-selected="false">🗺 Локации</button>
+        <button type="button" class="sp-tab-btn" data-sp-tab="achievements" role="tab" aria-selected="false">🏆 Достижения <span id="sp-ach-tab-badge" class="badge" hidden>0</span></button>
+        <button type="button" class="sp-tab-btn" data-sp-tab="campaign" role="tab" aria-selected="false">📖 Кампания</button>
       </div>
       <div id="sp-body" class="cmp-modal-body"></div>
     </div>
@@ -455,10 +456,10 @@
     <div class="cmp-modal-shell">
       <div class="cmp-modal-head">
         <div class="cmp-modal-titles">
-          <p class="cmp-modal-eyebrow">Р—Р°РїР°РґРЅС‹Р№ РђРІР°Р»РѕРЅ</p>
-          <h2 id="stats-dialog-title" class="cmp-modal-title">РЎС‚Р°С‚РёСЃС‚РёРєР° РєР°РјРїР°РЅРёР№</h2>
+          <p class="cmp-modal-eyebrow">Западный Авалон</p>
+          <h2 id="stats-dialog-title" class="cmp-modal-title">Статистика кампаний</h2>
         </div>
-        <button id="stats-close" type="button" class="btn-ghost btn-icon" aria-label="Р—Р°РєСЂС‹С‚СЊ СЃС‚Р°С‚РёСЃС‚РёРєСѓ">вњ•</button>
+        <button id="stats-close" type="button" class="btn-ghost btn-icon" aria-label="Закрыть статистику">✕</button>
       </div>
       <div id="stats-dialog-body" class="cmp-modal-body"></div>
     </div>
@@ -468,10 +469,10 @@
     <div class="cmp-modal-shell">
       <div class="cmp-modal-head">
         <div class="cmp-modal-titles">
-          <p id="next-day-eyebrow" class="cmp-modal-eyebrow">РљРѕРЅРµС† РґРЅСЏ Рё РѕС‚РґС‹С…</p>
-          <h2 id="next-day-title" class="cmp-modal-title">РџРµСЂРµС…РѕРґ Рє СЃР»РµРґСѓСЋС‰РµРјСѓ РґРЅСЋ</h2>
+          <p id="next-day-eyebrow" class="cmp-modal-eyebrow">Конец дня и отдых</p>
+          <h2 id="next-day-title" class="cmp-modal-title">Переход к следующему дню</h2>
         </div>
-        <button id="next-day-close" type="button" class="btn-ghost btn-icon" aria-label="Р—Р°РєСЂС‹С‚СЊ РѕРєРЅРѕ РєРѕРЅС†Р° РґРЅСЏ">вњ•</button>
+        <button id="next-day-close" type="button" class="btn-ghost btn-icon" aria-label="Закрыть окно конца дня">✕</button>
       </div>
       <div id="next-day-body" class="cmp-modal-body"></div>
     </div>

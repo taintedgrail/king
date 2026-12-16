@@ -1,0 +1,11 @@
+{
+  "name": "Осквернённый Грааль · Короли краха",
+  "short_name": "Грааль",
+  "description": "Интерактивный Журнал исследований и Книга секретов",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#14110f",
+  "theme_color": "#14110f",
+  "lang": "ru"
+}
