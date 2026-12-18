@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- Graal Reader v1.0.0 build 7 (web) -->
+<!-- Graal Reader v1.0.1 build 11 (web) -->
 <html lang="ru" data-theme="dark" data-font="1">
 <head>
   <meta charset="utf-8">
@@ -8,7 +8,7 @@
   <link rel="manifest" href="manifest.webmanifest">
   <meta name="theme-color" content="#14110f">
   <link rel="stylesheet" href="app.min.css">
-  <script>window.__GRAAL_RELEASE__={"mode":"web","packDir":"packs","coreFile":"c527d0316eb.pak","salt":"6671c29e9010020660ff252c","k":[[92,200,153,253,159,232,88,217],[71,21,117,146,243,146,64,141],[168,29,88,9,12,102,95,223],[98,147,135,104,69,133,136,239]],"m":[75,26,76,172,75,45,209,82,64,195,44,216,30,72,114,5,8,232,80,194,121,146,232,2,229,25,204,154,251,104,40,95],"domains":["taintedgrail.github.io"],"cacheName":"graal-reader-v1.0.0-b7"};</script>
+  <script>window.__GRAAL_RELEASE__={"mode":"web","packDir":"packs","coreFile":"c036504ae96.pak","salt":"58180892776f7a444801096f","k":[[173,169,164,151,181,109,243,34],[183,77,249,48,43,199,176,82],[171,113,127,248,110,5,238,99],[91,187,201,78,203,81,99,229]],"m":[167,175,230,61,28,67,5,244,62,86,94,20,220,220,135,207,136,20,182,0,36,122,28,193,53,87,138,127,197,71,147,110],"domains":["taintedgrail.github.io"],"cacheName":"graal-reader-v1.0.1-b11-58180892","packsCacheName":"graal-packs-v1"};</script>
   <script src="app.min.js" defer></script>
 </head>
 <body>
@@ -103,38 +103,83 @@
         <h1>Осквернённый Грааль</h1>
         <p class="subtitle">Журнал исследований и Книга секретов</p>
       </div>
-      <div class="toolbar" role="toolbar" aria-label="Быстрые инструменты">
-        <button id="menu-btn" type="button" class="tool-btn" title="Открыть главное меню и слоты сохранений">
-          <span class="tool-icon" aria-hidden="true">☰</span>
-          <span class="tool-label">Меню</span>
-        </button>
-        <button id="save-panel-btn" type="button" class="tool-btn" aria-haspopup="dialog" aria-controls="save-panel-dialog" title="Открыть панель сохранения отряда и кампании">
-          <span class="tool-icon" aria-hidden="true">💾</span>
-          <span class="tool-label">Сейв</span>
-          <span id="save-panel-badge" class="badge badge-subtle" hidden>С1 · Д1</span>
-        </button>
-        <button id="world-map-btn" type="button" class="tool-btn" aria-haspopup="dialog" aria-controls="world-map-dialog" title="Открыть общую карту Авалона">
-          <span class="tool-icon" aria-hidden="true">🗺</span>
-          <span class="tool-label">Карта</span>
-        </button>
-        <button id="region-btn" type="button" class="tool-btn" aria-haspopup="dialog" aria-controls="region-dialog" title="Открыть карту текущей местности">
-          <span class="tool-icon" aria-hidden="true">🧭</span>
-          <span class="tool-label">Местность</span>
-          <span id="region-badge" class="badge badge-subtle" hidden>I</span>
-        </button>
-        <button id="achievements-btn" type="button" class="tool-btn" aria-haspopup="dialog" aria-controls="achievements-drawer">
-          <span class="tool-label">Достижения</span>
-          <span id="achievements-badge" class="badge" hidden>0</span>
-        </button>
-        <button id="theme-toggle" type="button" class="tool-btn" title="Переключить тему (Ночной стол / Пергамент)">
-          <span id="theme-label" class="tool-label">Ночной стол</span>
-        </button>
-        <button id="settings-btn" type="button" class="tool-btn" aria-expanded="false" aria-controls="settings-panel">
-          <span class="tool-label">Настройки</span>
+      <div class="header-status">
+        <button id="header-slot-pill" type="button" class="header-slot-pill" hidden aria-haspopup="dialog" aria-controls="save-panel-dialog" title="Открыть панель сохранения отряда и кампании">
+          <span class="header-slot-dot" aria-hidden="true"></span>
+          <span id="header-slot-text">Слот 1 · День 1</span>
         </button>
       </div>
     </div>
   </header>
+
+  <aside id="side-dock" class="side-dock" role="toolbar" aria-label="Панель инструментов">
+    <div class="dock-group" role="group" aria-label="Кампания и мир">
+      <button id="world-map-btn" type="button" class="dock-btn" aria-haspopup="dialog" aria-controls="world-map-dialog" aria-label="Общая карта Авалона">
+        <span class="dock-icon" aria-hidden="true">🗺</span>
+        <span class="dock-tip">
+          <span class="dock-tip-title">Карта Авалона</span>
+        </span>
+      </button>
+      <button id="region-btn" type="button" class="dock-btn" aria-haspopup="dialog" aria-controls="region-dialog" aria-label="Карта текущей местности">
+        <span class="dock-icon" aria-hidden="true">🧭</span>
+        <span id="region-badge" class="dock-badge dock-badge-subtle" hidden>I</span>
+        <span class="dock-tip">
+          <span class="dock-tip-title">Местность</span>
+          <span id="region-tip-sub" class="dock-tip-sub" hidden></span>
+        </span>
+      </button>
+      <button id="achievements-btn" type="button" class="dock-btn" aria-haspopup="dialog" aria-controls="achievements-drawer" aria-label="Лист достижений">
+        <span class="dock-icon dock-icon-accent" aria-hidden="true">✦</span>
+        <span id="achievements-badge" class="dock-badge" hidden>0</span>
+        <span class="dock-tip">
+          <span class="dock-tip-title">Достижения</span>
+        </span>
+      </button>
+    </div>
+    <div class="dock-divider" aria-hidden="true"></div>
+    <div class="dock-group" role="group" aria-label="Система и вид">
+      <button id="menu-btn" type="button" class="dock-btn" aria-label="Главное меню и слоты сохранений">
+        <span class="dock-icon" aria-hidden="true">☰</span>
+        <span class="dock-tip">
+          <span class="dock-tip-title">Главное меню</span>
+        </span>
+      </button>
+      <button id="theme-toggle" type="button" class="dock-btn" aria-label="Переключить тему (Ночной стол / Пергамент)">
+        <span id="theme-icon" class="dock-icon" aria-hidden="true">🌙</span>
+        <span class="dock-tip">
+          <span id="theme-label" class="dock-tip-title">Ночной стол</span>
+        </span>
+      </button>
+      <button id="settings-btn" type="button" class="dock-btn" aria-haspopup="dialog" aria-expanded="false" aria-controls="settings-dialog" aria-label="Настройки читалки">
+        <span class="dock-icon" aria-hidden="true">⚙</span>
+        <span class="dock-tip">
+          <span class="dock-tip-title">Настройки</span>
+        </span>
+      </button>
+    </div>
+  </aside>
+
+  <div id="sticky-bar" class="sticky-bar" hidden aria-label="Быстрая панель чтения">
+    <div class="sticky-bar-inner">
+      <div class="sticky-current" id="sticky-current" title="Текущий шаг цепочки">
+        <span class="sticky-current-badge" id="sticky-current-badge">Читалка</span>
+        <span class="sticky-current-title" id="sticky-current-title"></span>
+      </div>
+      <form id="sticky-jump-form" class="sticky-jump-form" aria-label="Быстрый переход по номеру">
+        <select id="sticky-book" aria-label="Источник для быстрого перехода">
+          <option value="journal">Ж</option>
+          <option value="secrets">КС</option>
+        </select>
+        <input id="sticky-number" type="text" placeholder="№ карты" autocomplete="off" aria-label="Номер карты или строфы">
+        <button type="submit" class="sticky-go-btn" title="Открыть">→</button>
+      </form>
+      <div class="sticky-tools">
+        <button id="sticky-filter-red" type="button" class="sticky-pill sticky-pill-red" aria-pressed="false" title="Переключить красный фильтр">Красный</button>
+        <button id="sticky-filter-blue" type="button" class="sticky-pill sticky-pill-blue" aria-pressed="false" title="Переключить синий фильтр">Синий</button>
+        <button id="sticky-step-back" type="button" class="sticky-back-btn" disabled title="Отменить последний шаг цепочки">↩ Назад</button>
+      </div>
+    </div>
+  </div>
 
   <main>
     <section class="controls" aria-label="Навигация и фильтры">
@@ -165,54 +210,6 @@
         <div class="chain-actions">
           <button id="step-back" type="button" class="btn-ghost" disabled title="Отменить последний шаг цепочки">Шаг назад</button>
           <button id="reset" type="button" class="btn-ghost">Сбросить</button>
-        </div>
-      </div>
-
-      <div id="settings-panel" class="settings-panel" hidden>
-        <div class="settings-grid">
-          <div class="setting-group">
-            <span class="setting-title">Размер текста</span>
-            <div class="segmented" role="group" aria-label="Размер шрифта">
-              <button type="button" class="font-btn" data-font-step="0" aria-pressed="false">A−</button>
-              <button type="button" class="font-btn" data-font-step="1" aria-pressed="true">A</button>
-              <button type="button" class="font-btn" data-font-step="2" aria-pressed="false">A+</button>
-              <button type="button" class="font-btn" data-font-step="3" aria-pressed="false">A++</button>
-            </div>
-          </div>
-          <div class="setting-group">
-            <span class="setting-title">Скорость озвучки</span>
-            <div class="segmented" role="group" aria-label="Скорость озвучки">
-              <button type="button" class="speed-btn" data-speed="0.85" aria-pressed="false">0.85×</button>
-              <button type="button" class="speed-btn" data-speed="1" aria-pressed="true">1×</button>
-              <button type="button" class="speed-btn" data-speed="1.15" aria-pressed="false">1.15×</button>
-              <button type="button" class="speed-btn" data-speed="1.25" aria-pressed="false">1.25×</button>
-              <button type="button" class="speed-btn" data-speed="1.5" aria-pressed="false">1.5×</button>
-            </div>
-          </div>
-          <div class="setting-group setting-checks">
-            <span class="setting-title">Партия и озвучка</span>
-            <label class="check-row"><input id="autoplay-audio" type="checkbox"> <span>Автовоспроизведение озвучки</span></label>
-            <label class="check-row"><input id="isolute" type="checkbox"> <span>Изолют в команде</span></label>
-            <label class="check-row"><input id="vision-read" type="checkbox"> <span>Видение прочитано командой (текущая локация)</span></label>
-          </div>
-          <div class="setting-group setting-screensaver">
-            <span class="setting-title">Атмосфера и скринсейвер</span>
-            <label class="check-row"><input id="art-backdrop-toggle" type="checkbox"> <span>Фоновые арты местности</span></label>
-            <label class="check-row"><input id="screensaver-enabled" type="checkbox"> <span>Скринсейвер при бездействии</span></label>
-            <div id="screensaver-slider-wrap" class="slider-row">
-              <div class="slider-head">
-                <label for="screensaver-minutes" class="muted">Задержка показа</label>
-                <strong id="screensaver-value" class="slider-value">3 мин</strong>
-              </div>
-              <input id="screensaver-minutes" type="range" min="1" max="10" step="1" value="3" aria-label="Через сколько минут включать скринсейвер">
-              <div class="slider-ticks muted" aria-hidden="true">
-                <span>1 мин</span>
-                <span>5 мин</span>
-                <span>10 мин</span>
-              </div>
-            </div>
-            <button id="screensaver-preview" type="button" class="btn-ghost btn-compact">Показать скринсейвер сейчас</button>
-          </div>
         </div>
       </div>
 
@@ -250,11 +247,6 @@
       <span>Шаг назад</span>
     </button>
   </div>
-  <button id="achievements-tab" type="button" class="achievements-edge-tab" aria-haspopup="dialog" aria-controls="achievements-drawer" title="Открыть лист достижений">
-    <span class="edge-tab-icon" aria-hidden="true">✦</span>
-    <span class="edge-tab-label">Достижения</span>
-    <span id="achievements-tab-badge" class="badge" hidden>0</span>
-  </button>
 
   <dialog id="achievement-dialog" class="modal-dialog ach-modal" aria-labelledby="ach-modal-title">
     <div id="ach-modal-card" class="ach-modal-card" data-fx="gold">
@@ -389,7 +381,7 @@
         </div>
         <p class="menu-tagline">Интерактивный Журнал исследований, Книга секретов, озвучка предысторий и спутник вашей кампании на землях Западного Авалона.</p>
         <div class="menu-meta-foot">
-          <span>4 слота сохранений · локальное хранилище + JSON-бэкап</span>
+          <span id="menu-footer-text">4 слота сохранений · локальное хранилище + JSON-бэкап</span>
           <span id="menu-version" class="menu-version-pill" hidden></span>
         </div>
       </div>
@@ -475,6 +467,133 @@
         <button id="next-day-close" type="button" class="btn-ghost btn-icon" aria-label="Закрыть окно конца дня">✕</button>
       </div>
       <div id="next-day-body" class="cmp-modal-body"></div>
+    </div>
+  </dialog>
+
+  <dialog id="settings-dialog" class="modal-dialog settings-dialog" aria-labelledby="settings-dialog-title">
+    <div class="cmp-modal-shell settings-modal-shell">
+      <div class="cmp-modal-head">
+        <div class="cmp-modal-titles">
+          <p class="cmp-modal-eyebrow">Персонализация читалки</p>
+          <h2 id="settings-dialog-title" class="cmp-modal-title">Настройки</h2>
+        </div>
+        <button id="settings-close" type="button" class="btn-ghost btn-icon" aria-label="Закрыть настройки">✕</button>
+      </div>
+      <div id="settings-panel" class="cmp-modal-body settings-modal-body">
+        <div class="settings-grid settings-dialog-grid">
+          <div class="setting-group setting-card">
+            <span class="setting-title">Тема и текст</span>
+            <div class="setting-subblock">
+              <span class="setting-sublabel muted">Оформление</span>
+              <div class="segmented" role="group" aria-label="Тема оформления">
+                <button type="button" class="theme-choice-btn" data-theme="dark" aria-pressed="true">🌙 Ночной стол</button>
+                <button type="button" class="theme-choice-btn" data-theme="light" aria-pressed="false">☀ Пергамент</button>
+              </div>
+            </div>
+            <div class="setting-subblock">
+              <span class="setting-sublabel muted">Размер шрифта</span>
+              <div class="segmented" role="group" aria-label="Размер шрифта">
+                <button type="button" class="font-btn" data-font-step="0" aria-pressed="false">A−</button>
+                <button type="button" class="font-btn" data-font-step="1" aria-pressed="true">A</button>
+                <button type="button" class="font-btn" data-font-step="2" aria-pressed="false">A+</button>
+                <button type="button" class="font-btn" data-font-step="3" aria-pressed="false">A++</button>
+              </div>
+            </div>
+          </div>
+          <div class="setting-group setting-card setting-checks">
+            <span class="setting-title">Партия и озвучка</span>
+            <div class="setting-subblock">
+              <span class="setting-sublabel muted">Скорость озвучки</span>
+              <div class="segmented" role="group" aria-label="Скорость озвучки">
+                <button type="button" class="speed-btn" data-speed="0.85" aria-pressed="false">0.85×</button>
+                <button type="button" class="speed-btn" data-speed="1" aria-pressed="true">1×</button>
+                <button type="button" class="speed-btn" data-speed="1.15" aria-pressed="false">1.15×</button>
+                <button type="button" class="speed-btn" data-speed="1.25" aria-pressed="false">1.25×</button>
+                <button type="button" class="speed-btn" data-speed="1.5" aria-pressed="false">1.5×</button>
+              </div>
+            </div>
+            <label class="check-row"><input id="autoplay-audio" type="checkbox"> <span>Автовоспроизведение озвучки</span></label>
+            <label class="check-row"><input id="skip-completed-audio" type="checkbox"> <span>Не повторять прослушанную озвучку</span></label>
+            <label class="check-row"><input id="isolute" type="checkbox"> <span>Изолют в команде</span></label>
+          </div>
+          <div class="setting-group setting-card setting-layout">
+            <span class="setting-title">Вид и лента</span>
+            <div class="slider-row">
+              <div class="slider-head">
+                <label for="feed-width-range" class="muted">Ширина основной ленты</label>
+                <strong id="feed-width-value" class="slider-value">840 px</strong>
+              </div>
+              <input id="feed-width-range" type="range" min="560" max="1400" step="20" value="840" aria-label="Ширина основной ленты в читалке">
+              <div class="preset-row" role="group" aria-label="Пресеты ширины ленты">
+                <button type="button" class="preset-btn feed-width-preset" data-value="720" aria-pressed="false">720</button>
+                <button type="button" class="preset-btn feed-width-preset" data-value="840" aria-pressed="true">840</button>
+                <button type="button" class="preset-btn feed-width-preset" data-value="1000" aria-pressed="false">1000</button>
+                <button type="button" class="preset-btn feed-width-preset" data-value="1200" aria-pressed="false">1200</button>
+              </div>
+            </div>
+            <div class="slider-row">
+              <div class="slider-head">
+                <label for="icon-scale-range" class="muted">Масштаб иконок в тексте</label>
+                <strong id="icon-scale-value" class="slider-value">100%</strong>
+              </div>
+              <input id="icon-scale-range" type="range" min="0.6" max="2.2" step="0.05" value="1" aria-label="Масштаб иконок в тексте читалки">
+              <div class="preset-row" role="group" aria-label="Пресеты масштаба иконок">
+                <button type="button" class="preset-btn icon-scale-preset" data-value="0.85" aria-pressed="false">85%</button>
+                <button type="button" class="preset-btn icon-scale-preset" data-value="1" aria-pressed="true">100%</button>
+                <button type="button" class="preset-btn icon-scale-preset" data-value="1.25" aria-pressed="false">125%</button>
+                <button type="button" class="preset-btn icon-scale-preset" data-value="1.5" aria-pressed="false">150%</button>
+              </div>
+            </div>
+          </div>
+          <div class="setting-group setting-card setting-screensaver">
+            <span class="setting-title">Атмосфера и офлайн</span>
+            <label class="check-row"><input id="art-backdrop-toggle" type="checkbox"> <span>Фоновые арты местности</span></label>
+            <label class="check-row"><input id="screensaver-enabled" type="checkbox"> <span>Скринсейвер при бездействии</span></label>
+            <div id="screensaver-slider-wrap" class="slider-row">
+              <div class="slider-head">
+                <label for="screensaver-minutes" class="muted">Задержка показа</label>
+                <strong id="screensaver-value" class="slider-value">3 мин</strong>
+              </div>
+              <input id="screensaver-minutes" type="range" min="1" max="10" step="1" value="3" aria-label="Через сколько минут включать скринсейвер">
+              <div class="slider-ticks muted" aria-hidden="true">
+                <span>1 мин</span>
+                <span>5 мин</span>
+                <span>10 мин</span>
+              </div>
+            </div>
+            <button id="screensaver-preview" type="button" class="btn-ghost btn-compact">Показать скринсейвер сейчас</button>
+            <div id="cache-settings-box" class="pwa-offline-box" hidden>
+              <button id="open-cache-manager-btn" type="button" class="btn-ghost btn-compact">Хранилище и офлайн-кэш…</button>
+              <p id="cache-settings-summary" class="pwa-offline-status">Кэширует карты, арты и озвучку в браузер.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="cache-dialog" class="modal-dialog cache-dialog" aria-labelledby="cache-dialog-title">
+    <div class="cmp-modal-shell cache-modal-shell">
+      <div class="cmp-modal-head">
+        <div class="cmp-modal-titles">
+          <p class="cmp-modal-eyebrow">Офлайн-режим и ускорение</p>
+          <h2 id="cache-dialog-title" class="cmp-modal-title">Хранилище и кэш ресурсов</h2>
+        </div>
+        <button id="cache-close" type="button" class="btn-ghost btn-icon" aria-label="Закрыть окно офлайн-кэша">✕</button>
+      </div>
+      <div id="cache-dialog-body" class="cmp-modal-body cache-modal-body"></div>
+    </div>
+  </dialog>
+
+  <dialog id="art-lightbox-dialog" class="modal-dialog art-lightbox-dialog" aria-labelledby="art-lightbox-title">
+    <div class="art-lightbox-shell">
+      <div class="art-lightbox-head">
+        <h2 id="art-lightbox-title" class="art-lightbox-title">Иллюстрация</h2>
+        <button id="art-lightbox-close" type="button" class="btn-ghost btn-icon" aria-label="Закрыть иллюстрацию">✕</button>
+      </div>
+      <div class="art-lightbox-stage">
+        <img id="art-lightbox-img" class="art-lightbox-img" alt="">
+      </div>
     </div>
   </dialog>
 </body>
