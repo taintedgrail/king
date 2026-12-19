@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- Graal Reader v1.0.1 build 11 (web) -->
+<!-- Graal Reader v1.0.1 build 12 (web) -->
 <html lang="ru" data-theme="dark" data-font="1">
 <head>
   <meta charset="utf-8">
@@ -8,7 +8,7 @@
   <link rel="manifest" href="manifest.webmanifest">
   <meta name="theme-color" content="#14110f">
   <link rel="stylesheet" href="app.min.css">
-  <script>window.__GRAAL_RELEASE__={"mode":"web","packDir":"packs","coreFile":"c036504ae96.pak","salt":"58180892776f7a444801096f","k":[[173,169,164,151,181,109,243,34],[183,77,249,48,43,199,176,82],[171,113,127,248,110,5,238,99],[91,187,201,78,203,81,99,229]],"m":[167,175,230,61,28,67,5,244,62,86,94,20,220,220,135,207,136,20,182,0,36,122,28,193,53,87,138,127,197,71,147,110],"domains":["taintedgrail.github.io"],"cacheName":"graal-reader-v1.0.1-b11-58180892","packsCacheName":"graal-packs-v1"};</script>
+  <script>window.__GRAAL_RELEASE__={"mode":"web","packDir":"packs","coreFile":"cbf5644507518.pak","salt":"ae15500b0bd24aefa9392660","k":[[12,33,107,218,229,182,2,138],[165,13,141,232,3,236,247,177],[188,81,172,155,176,206,97,3],[185,127,4,169,133,246,174,179]],"m":[236,243,60,68,16,151,135,34,87,161,97,67,14,58,148,163,160,156,28,223,190,168,11,215,104,89,19,195,243,146,200,159],"domains":["taintedgrail.github.io"],"cacheName":"graal-reader-v1.0.1-b12-6b9cf7c4a1","packsCacheName":"graal-packs-v1","buildSig":"6b9cf7c4a1","version":"1.0.1","build":12};</script>
   <script src="app.min.js" defer></script>
 </head>
 <body>
@@ -107,6 +107,10 @@
         <button id="header-slot-pill" type="button" class="header-slot-pill" hidden aria-haspopup="dialog" aria-controls="save-panel-dialog" title="Открыть панель сохранения отряда и кампании">
           <span class="header-slot-dot" aria-hidden="true"></span>
           <span id="header-slot-text">Слот 1 · День 1</span>
+        </button>
+        <button id="header-next-day-btn" type="button" class="header-next-day-btn" hidden aria-haspopup="dialog" aria-controls="next-day-dialog" title="Завершить день, применить отдых и перейти к следующему дню">
+          <span class="header-next-day-icon" aria-hidden="true">🌙</span>
+          <span class="header-next-day-label">Следующий день</span>
         </button>
       </div>
     </div>
@@ -596,5 +600,16 @@
       </div>
     </div>
   </dialog>
+
+  <div id="update-banner" class="update-banner" hidden role="status" aria-live="polite">
+    <div class="update-banner-copy">
+      <strong id="update-banner-title" class="update-banner-title">Доступно обновление</strong>
+      <span id="update-banner-sub" class="update-banner-sub">Загруженные офлайн-ресурсы сохранятся — обновятся только изменённые пакеты.</span>
+    </div>
+    <div class="update-banner-actions">
+      <button id="update-banner-apply" type="button" class="btn-primary btn-compact">Обновить сейчас</button>
+      <button id="update-banner-dismiss" type="button" class="btn-ghost btn-compact" aria-label="Скрыть уведомление">Позже</button>
+    </div>
+  </div>
 </body>
 </html>
